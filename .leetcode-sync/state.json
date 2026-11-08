@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2184787797,
+  "synced_through": 2191334644,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4553,6 +4553,78 @@
       },
       "submissions": [
         {"id":2184787797,"status":"Accepted","lang":"mysql","timestamp":1793284576,"runtime":"880 ms","memory":"0B"}
+      ]
+    },
+    "rearrange-products-table": {
+      "id": "1795",
+      "title": "Rearrange Products Table",
+      "slug": "rearrange-products-table",
+      "difficulty": "Easy",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1795-rearrange-products-table",
+      "first_attempt_at": 1793284995,
+      "last_attempt_at": 1793284995,
+      "solved_at": 1793284995,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2184793059,"status":"Accepted","lang":"mysql","timestamp":1793284995,"runtime":"1079 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2184793059,"status":"Accepted","lang":"mysql","timestamp":1793284995,"runtime":"1079 ms","memory":"0B"}
+      ]
+    },
+    "combine-two-tables": {
+      "id": "175",
+      "title": "Combine Two Tables",
+      "slug": "combine-two-tables",
+      "difficulty": "Easy",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0175-combine-two-tables",
+      "first_attempt_at": 1794060328,
+      "last_attempt_at": 1794060328,
+      "solved_at": 1794060328,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2191304088,"status":"Accepted","lang":"mysql","timestamp":1794060328,"runtime":"511 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2191304088,"status":"Accepted","lang":"mysql","timestamp":1794060328,"runtime":"511 ms","memory":"0B"}
+      ]
+    },
+    "employees-earning-more-than-their-managers": {
+      "id": "181",
+      "title": "Employees Earning More Than Their Managers",
+      "slug": "employees-earning-more-than-their-managers",
+      "difficulty": "Easy",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0181-employees-earning-more-than-their-managers",
+      "first_attempt_at": 1794061444,
+      "last_attempt_at": 1794061444,
+      "solved_at": 1794061444,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2191314041,"status":"Accepted","lang":"mysql","timestamp":1794061444,"runtime":"714 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2191314041,"status":"Accepted","lang":"mysql","timestamp":1794061444,"runtime":"714 ms","memory":"0B"}
+      ]
+    },
+    "duplicate-emails": {
+      "id": "182",
+      "title": "Duplicate Emails",
+      "slug": "duplicate-emails",
+      "difficulty": "Easy",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0182-duplicate-emails",
+      "first_attempt_at": 1794062742,
+      "last_attempt_at": 1794062742,
+      "solved_at": 1794062742,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2191334644,"status":"Accepted","lang":"mysql","timestamp":1794062742,"runtime":"474 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2191334644,"status":"Accepted","lang":"mysql","timestamp":1794062742,"runtime":"474 ms","memory":"0B"}
       ]
     }
   }

@@ -4,10 +4,13 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 35 | 35 | 0 | 35 | 0 | 0 |
+| 39 | 39 | 0 | 39 | 0 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 175 | [Combine Two Tables](../Database/0175-combine-two-tables/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
+| 181 | [Employees Earning More Than Their Managers](../Database/0181-employees-earning-more-than-their-managers/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
+| 182 | [Duplicate Emails](../Database/0182-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 183 | [Customers Who Never Order](../Database/0183-customers-who-never-order/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
 | 196 | [Delete Duplicate Emails](../Database/0196-delete-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
 | 197 | [Rising Temperature](../Database/0197-rising-temperature/README.md) | Easy | Solved | 3 | mysql | 2026-10-03 |
@@ -41,5 +44,6 @@
 | 1741 | [Find Total Time Spent by Each Employee](../Database/1741-find-total-time-spent-by-each-employee/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |
 | 1757 | [Recyclable and Low Fat Products](../Database/1757-recyclable-and-low-fat-products/README.md) | Easy | Solved | 4 | mysql | 2026-09-07 |
 | 1789 | [Primary Department for Each Employee](../Database/1789-primary-department-for-each-employee/README.md) | Easy | Solved | 1 | mysql | 2026-10-12 |
+| 1795 | [Rearrange Products Table](../Database/1795-rearrange-products-table/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |
 | 1978 | [Employees Whose Manager Left the Company](../Database/1978-employees-whose-manager-left-the-company/README.md) | Easy | Solved | 1 | mysql | 2026-10-11 |
 | 2356 | [Number of Unique Subjects Taught by Each Teacher](../Database/2356-number-of-unique-subjects-taught-by-each-teacher/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |

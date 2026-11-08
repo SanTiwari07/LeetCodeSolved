@@ -1,0 +1,5 @@
+# Write your MySQL query statement below
+select distinct p.email as Email
+from Person p
+join Person pp on p.email = pp.email
+where p.id <> pp.id
