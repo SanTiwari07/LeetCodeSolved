@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 239 | 233 | 6 | 160 | 70 | 3 | 2026-11-07 |
+| 240 | 234 | 6 | 160 | 71 | 3 | 2026-11-08 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 117 | 112 | 5 | 64 | 50 | 3 |
+| [Array](Array/README.md) | 118 | 113 | 5 | 64 | 51 | 3 |
 | [Database](Database/README.md) | 39 | 39 | 0 | 39 | 0 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-11-08 | [1267. Count Servers that Communicate](Array/1267-count-servers-that-communicate/README.md) | Accepted | cpp |
 | 2026-11-07 | [182. Duplicate Emails](Database/0182-duplicate-emails/README.md) | Accepted | mysql |
 | 2026-11-07 | [181. Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/README.md) | Accepted | mysql |
 | 2026-11-07 | [175. Combine Two Tables](Database/0175-combine-two-tables/README.md) | Accepted | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-10-23 | [415. Add Strings](Math/0415-add-strings/README.md) | Accepted | cpp |
 | 2026-10-22 | [3942. Minimum Operations to Sort a Permutation](Array/3942-minimum-operations-to-sort-a-permutation/README.md) | Accepted | cpp |
 | 2026-10-21 | [3863. Minimum Operations to Sort a String](String/3863-minimum-operations-to-sort-a-string/README.md) | Accepted | cpp |
-| 2026-10-20 | [1517. Find Users With Valid E-Mails](Database/1517-find-users-with-valid-e-mails/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-11 | 3 | 3 |
+| 2026-11 | 4 | 4 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
 | 2026-08 | 1 | 1 |
@@ -223,6 +223,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1200 | [Minimum Absolute Difference](Array/1200-minimum-absolute-difference/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-01-26 | 2026-01-26 |
 | 1211 | [Queries Quality and Percentage](Database/1211-queries-quality-and-percentage/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-10 | 2026-10-10 |
 | 1251 | [Average Selling Price](Database/1251-average-selling-price/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-09 | 2026-10-09 |
+| 1267 | [Count Servers that Communicate](Array/1267-count-servers-that-communicate/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-11-08 | 2026-11-08 |
 | 1280 | [Students and Examinations](Database/1280-students-and-examinations/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-05 | 2026-10-05 |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](Math/1281-subtract-the-product-and-sum-of-digits-of-an-integer/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-09-19 | 2025-09-19 |
 | 1283 | [Find the Smallest Divisor Given a Threshold](Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-09-28 | 2025-09-28 |

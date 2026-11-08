@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2191334644,
+  "synced_through": 2192005225,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4625,6 +4625,24 @@
       },
       "submissions": [
         {"id":2191334644,"status":"Accepted","lang":"mysql","timestamp":1794062742,"runtime":"474 ms","memory":"0B"}
+      ]
+    },
+    "count-servers-that-communicate": {
+      "id": "1267",
+      "title": "Count Servers that Communicate",
+      "slug": "count-servers-that-communicate",
+      "difficulty": "Medium",
+      "tags": ["Array","Depth-First Search","Breadth-First Search","Union-Find","Matrix","Counting"],
+      "topic": "Array",
+      "dir": "Array/1267-count-servers-that-communicate",
+      "first_attempt_at": 1794154128,
+      "last_attempt_at": 1794154128,
+      "solved_at": 1794154128,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2192005225,"status":"Accepted","lang":"cpp","timestamp":1794154128,"runtime":"0 ms","memory":"26.4 MB"}
+      },
+      "submissions": [
+        {"id":2192005225,"status":"Accepted","lang":"cpp","timestamp":1794154128,"runtime":"0 ms","memory":"26.4 MB"}
       ]
     }
   }

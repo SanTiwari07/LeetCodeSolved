@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 117 | 112 | 5 | 64 | 50 | 3 |
+| 118 | 113 | 5 | 64 | 51 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -78,6 +78,7 @@
 | 1037 | [Valid Boomerang](../Array/1037-valid-boomerang/README.md) | Easy | Solved | 1 | cpp | 2025-12-16 |
 | 1046 | [Last Stone Weight](../Array/1046-last-stone-weight/README.md) | Easy | Solved | 2 | cpp | 2025-10-19 |
 | 1200 | [Minimum Absolute Difference](../Array/1200-minimum-absolute-difference/README.md) | Easy | Solved | 2 | cpp | 2026-01-26 |
+| 1267 | [Count Servers that Communicate](../Array/1267-count-servers-that-communicate/README.md) | Medium | Solved | 1 | cpp | 2026-11-08 |
 | 1283 | [Find the Smallest Divisor Given a Threshold](../Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Medium | Solved | 3 | cpp | 2025-09-28 |
 | 1304 | [Find N Unique Integers Sum up to Zero](../Array/1304-find-n-unique-integers-sum-up-to-zero/README.md) | Easy | Solved | 1 | cpp | 2026-01-28 |
 | 1464 | [Maximum Product of Two Elements in an Array](../Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Easy | Solved | 1 | cpp | 2026-07-27 |
