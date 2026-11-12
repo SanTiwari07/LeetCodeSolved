@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 240 | 234 | 6 | 160 | 71 | 3 | 2026-11-08 |
+| 241 | 235 | 6 | 161 | 71 | 3 | 2026-11-12 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 118 | 113 | 5 | 64 | 51 | 3 |
+| [Array](Array/README.md) | 119 | 114 | 5 | 65 | 51 | 3 |
 | [Database](Database/README.md) | 39 | 39 | 0 | 39 | 0 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-11-12 | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](Array/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | Accepted | cpp |
 | 2026-11-08 | [1267. Count Servers that Communicate](Array/1267-count-servers-that-communicate/README.md) | Accepted | cpp |
 | 2026-11-07 | [182. Duplicate Emails](Database/0182-duplicate-emails/README.md) | Accepted | mysql |
 | 2026-11-07 | [181. Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/README.md) | Accepted | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-10-24 | [217. Contains Duplicate](Array/0217-contains-duplicate/README.md) | Accepted | cpp |
 | 2026-10-23 | [415. Add Strings](Math/0415-add-strings/README.md) | Accepted | cpp |
 | 2026-10-22 | [3942. Minimum Operations to Sort a Permutation](Array/3942-minimum-operations-to-sort-a-permutation/README.md) | Accepted | cpp |
-| 2026-10-21 | [3863. Minimum Operations to Sort a String](String/3863-minimum-operations-to-sort-a-string/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-11 | 4 | 4 |
+| 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
 | 2026-08 | 1 | 1 |
@@ -294,6 +294,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3019 | [Number of Changing Keys](String/3019-number-of-changing-keys/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2025-09-21 | 2025-09-21 |
 | 3024 | [Type of Triangle](Array/3024-type-of-triangle/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-08-28 | 2025-08-28 |
 | 3065 | [Minimum Operations to Exceed Threshold Value I](Array/3065-minimum-operations-to-exceed-threshold-value-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-08-26 | 2025-08-26 |
+| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](Array/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-11-12 | 2026-11-12 |
 | 3217 | [Delete Nodes From Linked List Present in Array](Array/3217-delete-nodes-from-linked-list-present-in-array/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2025-11-01 | 2025-11-01 |
 | 3227 | [Vowels Game in a String](Math/3227-vowels-game-in-a-string/README.md) | [Math](Math/README.md) | Medium | Solved | 4 | 2025-09-12 | 2025-09-12 |
 | 3232 | [Find if Digit Game Can Be Won](Array/3232-find-if-digit-game-can-be-won/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2025-09-18 | 2025-09-18 |

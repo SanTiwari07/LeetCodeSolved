@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 118 | 113 | 5 | 64 | 51 | 3 |
+| 119 | 114 | 5 | 65 | 51 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -111,6 +111,7 @@
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](../Array/3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md) | Easy | Solved | 3 | cpp | 2026-02-01 |
 | 3024 | [Type of Triangle](../Array/3024-type-of-triangle/README.md) | Easy | Solved | 2 | cpp | 2025-08-28 |
 | 3065 | [Minimum Operations to Exceed Threshold Value I](../Array/3065-minimum-operations-to-exceed-threshold-value-i/README.md) | Easy | Solved | 1 | cpp | 2025-08-26 |
+| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](../Array/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | Easy | Solved | 1 | cpp | 2026-11-12 |
 | 3217 | [Delete Nodes From Linked List Present in Array](../Array/3217-delete-nodes-from-linked-list-present-in-array/README.md) | Medium | Solved | 2 | cpp | 2025-11-01 |
 | 3232 | [Find if Digit Game Can Be Won](../Array/3232-find-if-digit-game-can-be-won/README.md) | Easy | Solved | 3 | cpp | 2025-09-18 |
 | 3314 | [Construct the Minimum Bitwise Array I](../Array/3314-construct-the-minimum-bitwise-array-i/README.md) | Easy | Solved | 2 | cpp | 2026-01-27 |

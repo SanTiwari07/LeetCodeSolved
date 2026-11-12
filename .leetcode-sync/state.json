@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2192005225,
+  "synced_through": 2194623834,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4643,6 +4643,24 @@
       },
       "submissions": [
         {"id":2192005225,"status":"Accepted","lang":"cpp","timestamp":1794154128,"runtime":"0 ms","memory":"26.4 MB"}
+      ]
+    },
+    "longest-strictly-increasing-or-strictly-decreasing-subarray": {
+      "id": "3105",
+      "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+      "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/3105-longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "first_attempt_at": 1794489484,
+      "last_attempt_at": 1794489484,
+      "solved_at": 1794489484,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2194623834,"status":"Accepted","lang":"cpp","timestamp":1794489484,"runtime":"0 ms","memory":"27.8 MB"}
+      },
+      "submissions": [
+        {"id":2194623834,"status":"Accepted","lang":"cpp","timestamp":1794489484,"runtime":"0 ms","memory":"27.8 MB"}
       ]
     }
   }
