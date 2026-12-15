@@ -36,6 +36,7 @@ Filed under their main topic, but they use this one too.
 | 268 | [Missing Number](../Array/0268-missing-number/README.md) | Array | Easy | Solved |
 | 347 | [Top K Frequent Elements](../Array/0347-top-k-frequent-elements/README.md) | Array | Medium | Solved |
 | 349 | [Intersection of Two Arrays](../Array/0349-intersection-of-two-arrays/README.md) | Array | Easy | Solved |
+| 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Array | Medium | Solved |
 | 2043 | [Simple Bank System](../Array/2043-simple-bank-system/README.md) | Array | Medium | Solved |
 | 2154 | [Keep Multiplying Found Values by Two](../Array/2154-keep-multiplying-found-values-by-two/README.md) | Array | Easy | Solved |
 | 2273 | [Find Resultant Array After Removing Anagrams](../Array/2273-find-resultant-array-after-removing-anagrams/README.md) | Array | Easy | Solved |

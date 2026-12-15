@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 3 | 2026-01-01 | 2026-01-01 |
+| Medium | Solved | 4 | 2026-01-01 | 2026-01-01 |
 
 **Topics:** Array, Prefix Sum
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 3 ms | 42.3 MB | 2026-01-01 |
+| [cpp](solution.cpp) | Accepted | 1 ms | 40.2 MB | 2026-12-15 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | Accepted | cpp | 1 ms | 40.2 MB |
 | 2026-01-01 | Accepted | cpp | 3 ms | 42.3 MB |
 | 2026-01-01 | Accepted | cpp | - | - |
 | 2026-01-01 | Wrong Answer | cpp | - | - |

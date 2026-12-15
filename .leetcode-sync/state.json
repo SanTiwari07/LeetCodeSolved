@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2217655950,
+  "synced_through": 2217715663,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -472,10 +472,10 @@
       "topic": "Array",
       "dir": "Array/0217-contains-duplicate",
       "first_attempt_at": 1754323940,
-      "last_attempt_at": 1792860801,
+      "last_attempt_at": 1797339219,
       "solved_at": 1754324468,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2180695885,"status":"Accepted","lang":"cpp","timestamp":1792860801,"runtime":"79 ms","memory":"111.2 MB"}
+        "cpp": {"file":"solution.cpp","id":2217659679,"status":"Accepted","lang":"cpp","timestamp":1797339219,"runtime":"100 ms","memory":"114.8 MB"}
       },
       "submissions": [
         {"id":1723287075,"status":"Wrong Answer","lang":"cpp","timestamp":1754323940,"runtime":null,"memory":null},
@@ -485,7 +485,8 @@
         {"id":1870721695,"status":"Accepted","lang":"cpp","timestamp":1767245053,"runtime":null,"memory":null},
         {"id":2078382950,"status":"Accepted","lang":"cpp","timestamp":1784810354,"runtime":null,"memory":null},
         {"id":2078386006,"status":"Accepted","lang":"cpp","timestamp":1784810551,"runtime":"72 ms","memory":"111.3 MB"},
-        {"id":2180695885,"status":"Accepted","lang":"cpp","timestamp":1792860801,"runtime":"79 ms","memory":"111.2 MB"}
+        {"id":2180695885,"status":"Accepted","lang":"cpp","timestamp":1792860801,"runtime":"79 ms","memory":"111.2 MB"},
+        {"id":2217659679,"status":"Accepted","lang":"cpp","timestamp":1797339219,"runtime":"100 ms","memory":"114.8 MB"}
       ]
     },
     "merge-sorted-array": {
@@ -3107,15 +3108,16 @@
       "topic": "Array",
       "dir": "Array/0238-product-of-array-except-self",
       "first_attempt_at": 1767251809,
-      "last_attempt_at": 1767252296,
+      "last_attempt_at": 1797341162,
       "solved_at": 1767251949,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1870799238,"status":"Accepted","lang":"cpp","timestamp":1767252296,"runtime":"3 ms","memory":"42.3 MB"}
+        "cpp": {"file":"solution.cpp","id":2217679596,"status":"Accepted","lang":"cpp","timestamp":1797341162,"runtime":"1 ms","memory":"40.2 MB"}
       },
       "submissions": [
         {"id":1870793996,"status":"Wrong Answer","lang":"cpp","timestamp":1767251809,"runtime":null,"memory":null},
         {"id":1870795459,"status":"Accepted","lang":"cpp","timestamp":1767251949,"runtime":null,"memory":null},
-        {"id":1870799238,"status":"Accepted","lang":"cpp","timestamp":1767252296,"runtime":"3 ms","memory":"42.3 MB"}
+        {"id":1870799238,"status":"Accepted","lang":"cpp","timestamp":1767252296,"runtime":"3 ms","memory":"42.3 MB"},
+        {"id":2217679596,"status":"Accepted","lang":"cpp","timestamp":1797341162,"runtime":"1 ms","memory":"40.2 MB"}
       ]
     },
     "valid-sudoku": {
@@ -3674,15 +3676,16 @@
       "topic": "Database",
       "dir": "Database/0584-find-customer-referee",
       "first_attempt_at": 1788801328,
-      "last_attempt_at": 1791630309,
+      "last_attempt_at": 1797339868,
       "solved_at": 1788801328,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2168080089,"status":"Accepted","lang":"mysql","timestamp":1791630309,"runtime":"579 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2217665939,"status":"Accepted","lang":"mysql","timestamp":1797339868,"runtime":"624 ms","memory":"0B"}
       },
       "submissions": [
         {"id":2134193849,"status":"Accepted","lang":"mysql","timestamp":1788801328,"runtime":null,"memory":null},
         {"id":2148736447,"status":"Accepted","lang":"mysql","timestamp":1790001146,"runtime":null,"memory":null},
-        {"id":2168080089,"status":"Accepted","lang":"mysql","timestamp":1791630309,"runtime":"579 ms","memory":"0B"}
+        {"id":2168080089,"status":"Accepted","lang":"mysql","timestamp":1791630309,"runtime":"579 ms","memory":"0B"},
+        {"id":2217665939,"status":"Accepted","lang":"mysql","timestamp":1797339868,"runtime":"624 ms","memory":"0B"}
       ]
     },
     "article-views-i": {
@@ -4662,6 +4665,24 @@
       },
       "submissions": [
         {"id":2194623834,"status":"Accepted","lang":"cpp","timestamp":1794489484,"runtime":"0 ms","memory":"27.8 MB"}
+      ]
+    },
+    "subarray-sum-equals-k": {
+      "id": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/0560-subarray-sum-equals-k",
+      "first_attempt_at": 1797344279,
+      "last_attempt_at": 1797344279,
+      "solved_at": 1797344279,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2217715663,"status":"Accepted","lang":"cpp","timestamp":1797344279,"runtime":"56 ms","memory":"51.1 MB"}
+      },
+      "submissions": [
+        {"id":2217715663,"status":"Accepted","lang":"cpp","timestamp":1797344279,"runtime":"56 ms","memory":"51.1 MB"}
       ]
     }
   }

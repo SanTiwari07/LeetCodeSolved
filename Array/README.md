@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 119 | 114 | 5 | 65 | 51 | 3 |
+| 120 | 115 | 5 | 65 | 52 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -47,8 +47,8 @@
 | 213 | [House Robber II](../Array/0213-house-robber-ii/README.md) | Medium | Attempted | 1 | cpp | - |
 | 215 | [Kth Largest Element in an Array](../Array/0215-kth-largest-element-in-an-array/README.md) | Medium | Solved | 4 | cpp | 2025-10-30 |
 | 216 | [Combination Sum III](../Array/0216-combination-sum-iii/README.md) | Medium | Solved | 1 | cpp | 2025-12-10 |
-| 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 8 | cpp | 2025-08-04 |
-| 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 3 | cpp | 2026-01-01 |
+| 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 9 | cpp | 2025-08-04 |
+| 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 4 | cpp | 2026-01-01 |
 | 239 | [Sliding Window Maximum](../Array/0239-sliding-window-maximum/README.md) | Hard | Solved | 3 | cpp | 2026-10-20 |
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Medium | Solved | 2 | cpp | 2025-08-18 |
 | 260 | [Single Number III](../Array/0260-single-number-iii/README.md) | Medium | Attempted | 1 | cpp | - |
@@ -63,6 +63,7 @@
 | 506 | [Relative Ranks](../Array/0506-relative-ranks/README.md) | Easy | Solved | 2 | cpp | 2025-10-30 |
 | 518 | [Coin Change II](../Array/0518-coin-change-ii/README.md) | Medium | Solved | 4 | cpp, python | 2025-10-19 |
 | 540 | [Single Element in a Sorted Array](../Array/0540-single-element-in-a-sorted-array/README.md) | Medium | Solved | 3 | cpp | 2025-08-19 |
+| 560 | [Subarray Sum Equals K](../Array/0560-subarray-sum-equals-k/README.md) | Medium | Solved | 1 | cpp | 2026-12-15 |
 | 628 | [Maximum Product of Three Numbers](../Array/0628-maximum-product-of-three-numbers/README.md) | Easy | Solved | 3 | cpp | 2026-01-23 |
 | 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Easy | Solved | 2 | cpp | 2025-08-23 |
 | 704 | [Binary Search](../Array/0704-binary-search/README.md) | Easy | Solved | 4 | cpp | 2025-08-16 |

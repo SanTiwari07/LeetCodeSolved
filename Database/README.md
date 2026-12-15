@@ -15,7 +15,7 @@
 | 196 | [Delete Duplicate Emails](../Database/0196-delete-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
 | 197 | [Rising Temperature](../Database/0197-rising-temperature/README.md) | Easy | Solved | 3 | mysql | 2026-10-03 |
 | 577 | [Employee Bonus](../Database/0577-employee-bonus/README.md) | Easy | Solved | 4 | mysql | 2026-10-05 |
-| 584 | [Find Customer Referee](../Database/0584-find-customer-referee/README.md) | Easy | Solved | 3 | mysql | 2026-09-07 |
+| 584 | [Find Customer Referee](../Database/0584-find-customer-referee/README.md) | Easy | Solved | 4 | mysql | 2026-09-07 |
 | 595 | [Big Countries](../Database/0595-big-countries/README.md) | Easy | Solved | 4 | mysql | 2026-10-03 |
 | 596 | [Classes With at Least 5 Students](../Database/0596-classes-with-at-least-5-students/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
 | 610 | [Triangle Judgement](../Database/0610-triangle-judgement/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
