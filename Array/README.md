@@ -8,7 +8,7 @@
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Two Sum](../Array/0001-two-sum/README.md) | Easy | Solved | 11 | cpp | 2025-07-25 |
+| 1 | [Two Sum](../Array/0001-two-sum/README.md) | Easy | Solved | 12 | cpp | 2025-07-25 |
 | 4 | [Median of Two Sorted Arrays](../Array/0004-median-of-two-sorted-arrays/README.md) | Hard | Solved | 2 | cpp | 2025-08-25 |
 | 11 | [Container With Most Water](../Array/0011-container-with-most-water/README.md) | Medium | Solved | 2 | cpp | 2025-10-04 |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Easy | Solved | 1 | cpp | 2026-01-19 |

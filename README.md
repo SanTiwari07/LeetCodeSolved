@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 241 | 235 | 6 | 161 | 71 | 3 | 2026-11-12 |
+| 241 | 235 | 6 | 161 | 71 | 3 | 2026-12-15 |
 
 ## Topics
 
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-15 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | cpp |
 | 2026-11-12 | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](Array/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | Accepted | cpp |
 | 2026-11-08 | [1267. Count Servers that Communicate](Array/1267-count-servers-that-communicate/README.md) | Accepted | cpp |
 | 2026-11-07 | [182. Duplicate Emails](Database/0182-duplicate-emails/README.md) | Accepted | mysql |
@@ -51,12 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-10-25 | [1327. List the Products Ordered in a Period](Database/1327-list-the-products-ordered-in-a-period/README.md) | Accepted | mysql |
 | 2026-10-24 | [217. Contains Duplicate](Array/0217-contains-duplicate/README.md) | Accepted | cpp |
 | 2026-10-23 | [415. Add Strings](Math/0415-add-strings/README.md) | Accepted | cpp |
-| 2026-10-22 | [3942. Minimum Operations to Sort a Permutation](Array/3942-minimum-operations-to-sort-a-permutation/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
+| 2026-12 | 0 | 1 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -75,7 +76,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | # | Problem | Topic | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Two Sum](Array/0001-two-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 11 | 2025-07-25 | 2025-07-25 |
+| 1 | [Two Sum](Array/0001-two-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 12 | 2025-07-25 | 2025-07-25 |
 | 2 | [Add Two Numbers](Linked-List/0002-add-two-numbers/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 8 | 2025-09-24 | 2025-09-24 |
 | 3 | [Longest Substring Without Repeating Characters](Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 3 | 2025-10-18 | 2025-10-18 |
 | 4 | [Median of Two Sorted Arrays](Array/0004-median-of-two-sorted-arrays/README.md) | [Array](Array/README.md) | Hard | Solved | 2 | 2025-08-25 | 2025-08-25 |

@@ -1,32 +1,26 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        vector<int>test = nums;
-        sort(test.begin(),test.end());
-        int a = 0;
-        int b = nums.size()-1;
-        int sample1,sample2;
-        while(a < b ){
-            if(test[a]+test[b] == target) {
-                sample1 =test[a];
-                sample2 =test[b];
-                break;
-            }
-            else if((test[a]+test[b]) > target) b--;
-            else if((test[a]+test[b]) < target) a++;
-        }
-        for(int x = 0 ; x < nums.size() ; x++){
-            if(nums[x]==sample1){
-                a = x;
+        vector<int> answer;
+        vector<int> sample = nums;
+        sort(sample.begin(), sample.end());
+        int left = 0 , right  = nums.size() - 1;
+        int axx, bxx;
+        while (left < right){
+            if((sample[left] + sample[right]) > target) right--;
+            else if((sample[left] + sample[right]) < target) left++;
+            else{
+                axx = sample[left];
+                bxx = sample[right];
                 break;
             }
         }
-        for(int x = 0 ; x < nums.size() ; x++){
-            if(nums[x]==sample2 && x !=a){
-                b = x;
-                break;
+        for(int a = 0 ; a < sample.size() ; a++){
+            if(nums[a] == axx || nums[a] == bxx) {
+                answer.push_back(a);
+                if(answer.size() == 2) break;
             }
         }
-        return {a,b};
+        return answer;
     }
 };
