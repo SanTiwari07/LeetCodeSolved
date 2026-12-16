@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2217715663,
+  "synced_through": 2218092572,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4052,13 +4052,14 @@
       "topic": "Database",
       "dir": "Database/1211-queries-quality-and-percentage",
       "first_attempt_at": 1791638661,
-      "last_attempt_at": 1791638661,
+      "last_attempt_at": 1797394357,
       "solved_at": 1791638661,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2168173084,"status":"Accepted","lang":"mysql","timestamp":1791638661,"runtime":"395 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2218082892,"status":"Accepted","lang":"mysql","timestamp":1797394357,"runtime":"322 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2168173084,"status":"Accepted","lang":"mysql","timestamp":1791638661,"runtime":"395 ms","memory":"0B"}
+        {"id":2168173084,"status":"Accepted","lang":"mysql","timestamp":1791638661,"runtime":"395 ms","memory":"0B"},
+        {"id":2218082892,"status":"Accepted","lang":"mysql","timestamp":1797394357,"runtime":"322 ms","memory":"0B"}
       ]
     },
     "number-of-unique-subjects-taught-by-each-teacher": {
@@ -4683,6 +4684,25 @@
       },
       "submissions": [
         {"id":2217715663,"status":"Accepted","lang":"cpp","timestamp":1797344279,"runtime":"56 ms","memory":"51.1 MB"}
+      ]
+    },
+    "managers-with-at-least-5-direct-reports": {
+      "id": "570",
+      "title": "Managers with at Least 5 Direct Reports",
+      "slug": "managers-with-at-least-5-direct-reports",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0570-managers-with-at-least-5-direct-reports",
+      "first_attempt_at": 1797395136,
+      "last_attempt_at": 1797395251,
+      "solved_at": 1797395251,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2218092572,"status":"Accepted","lang":"mysql","timestamp":1797395251,"runtime":"347 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2218091270,"status":"Runtime Error","lang":"mysql","timestamp":1797395136,"runtime":null,"memory":null},
+        {"id":2218092572,"status":"Accepted","lang":"mysql","timestamp":1797395251,"runtime":"347 ms","memory":"0B"}
       ]
     }
   }

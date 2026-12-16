@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 39 | 39 | 0 | 39 | 0 | 0 |
+| 40 | 40 | 0 | 39 | 1 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | 183 | [Customers Who Never Order](../Database/0183-customers-who-never-order/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
 | 196 | [Delete Duplicate Emails](../Database/0196-delete-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
 | 197 | [Rising Temperature](../Database/0197-rising-temperature/README.md) | Easy | Solved | 3 | mysql | 2026-10-03 |
+| 570 | [Managers with at Least 5 Direct Reports](../Database/0570-managers-with-at-least-5-direct-reports/README.md) | Medium | Solved | 2 | mysql | 2026-12-16 |
 | 577 | [Employee Bonus](../Database/0577-employee-bonus/README.md) | Easy | Solved | 4 | mysql | 2026-10-05 |
 | 584 | [Find Customer Referee](../Database/0584-find-customer-referee/README.md) | Easy | Solved | 4 | mysql | 2026-09-07 |
 | 595 | [Big Countries](../Database/0595-big-countries/README.md) | Easy | Solved | 4 | mysql | 2026-10-03 |
@@ -25,7 +26,7 @@
 | 1075 | [Project Employees I](../Database/1075-project-employees-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |
 | 1141 | [User Activity for the Past 30 Days I](../Database/1141-user-activity-for-the-past-30-days-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-20 |
 | 1148 | [Article Views I](../Database/1148-article-views-i/README.md) | Easy | Solved | 2 | mysql | 2026-10-02 |
-| 1211 | [Queries Quality and Percentage](../Database/1211-queries-quality-and-percentage/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |
+| 1211 | [Queries Quality and Percentage](../Database/1211-queries-quality-and-percentage/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
 | 1251 | [Average Selling Price](../Database/1251-average-selling-price/README.md) | Easy | Solved | 4 | mysql | 2026-10-09 |
 | 1280 | [Students and Examinations](../Database/1280-students-and-examinations/README.md) | Easy | Solved | 4 | mysql | 2026-10-05 |
 | 1327 | [List the Products Ordered in a Period](../Database/1327-list-the-products-ordered-in-a-period/README.md) | Easy | Solved | 1 | mysql | 2026-10-25 |

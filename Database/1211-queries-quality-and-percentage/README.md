@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2026-10-10 | 2026-10-10 |
+| Easy | Solved | 2 | 2026-10-10 | 2026-10-10 |
 
 **Topics:** Database
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [mysql](solution.sql) | Accepted | 395 ms | 0B | 2026-10-10 |
+| [mysql](solution.sql) | Accepted | 322 ms | 0B | 2026-12-16 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | Accepted | mysql | 322 ms | 0B |
 | 2026-10-10 | Accepted | mysql | 395 ms | 0B |
 
 ## Problem
@@ -59,6 +60,8 @@ The <code>rating</code> column has a value from <strong>1</strong> to <strong>5<
 <p>Write a solution to find each <code>query_name</code>, the <code>quality</code> and <code>poor_query_percentage</code>.</p>
 
 <p>Both <code>quality</code> and <code>poor_query_percentage</code> should be <strong>rounded to 2 decimal places</strong>.</p>
+
+<p>When rounding to two decimal places, values exactly halfway between two possible results are rounded away from zero. For example, 0.125 is rounded to 0.13.</p>
 
 <p>Return the result table in <strong>any order</strong>.</p>
 
