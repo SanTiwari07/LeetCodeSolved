@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2223338037,
+  "synced_through": 2223499074,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4787,13 +4787,14 @@
       "topic": "Database",
       "dir": "Database/0550-game-play-analysis-iv",
       "first_attempt_at": 1798034020,
-      "last_attempt_at": 1798034020,
+      "last_attempt_at": 1798047791,
       "solved_at": 1798034020,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2223338037,"status":"Accepted","lang":"mysql","timestamp":1798034020,"runtime":"609 ms","memory":"0B"}
+        "mysql": {"file":"solution.sql","id":2223499074,"status":"Accepted","lang":"mysql","timestamp":1798047791,"runtime":"577 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2223338037,"status":"Accepted","lang":"mysql","timestamp":1798034020,"runtime":"609 ms","memory":"0B"}
+        {"id":2223338037,"status":"Accepted","lang":"mysql","timestamp":1798034020,"runtime":"609 ms","memory":"0B"},
+        {"id":2223499074,"status":"Accepted","lang":"mysql","timestamp":1798047791,"runtime":"577 ms","memory":"0B"}
       ]
     }
   }
