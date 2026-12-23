@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 243 | 237 | 6 | 161 | 73 | 3 | 2026-12-16 |
+| 247 | 241 | 6 | 161 | 77 | 3 | 2026-12-16 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 120 | 115 | 5 | 65 | 52 | 3 |
-| [Database](Database/README.md) | 40 | 40 | 0 | 39 | 1 | 0 |
+| [Database](Database/README.md) | 44 | 44 | 0 | 39 | 5 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -37,6 +37,11 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-16 | [1174. Immediate Food Delivery II](Database/1174-immediate-food-delivery-ii/README.md) | Accepted | mysql |
+| 2026-12-16 | [1193. Monthly Transactions I](Database/1193-monthly-transactions-i/README.md) | Accepted | mysql |
+| 2026-12-16 | [176. Second Highest Salary](Database/0176-second-highest-salary/README.md) | Accepted | mysql |
+| 2026-12-16 | [176. Second Highest Salary](Database/0176-second-highest-salary/README.md) | Accepted | mysql |
+| 2026-12-16 | [1934. Confirmation Rate](Database/1934-confirmation-rate/README.md) | Accepted | mysql |
 | 2026-12-16 | [570. Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/README.md) | Accepted | mysql |
 | 2026-12-16 | [570. Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/README.md) | Runtime Error | mysql |
 | 2026-12-16 | [1211. Queries Quality and Percentage](Database/1211-queries-quality-and-percentage/README.md) | Accepted | mysql |
@@ -47,17 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-15 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | cpp |
 | 2026-11-12 | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](Array/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | Accepted | cpp |
 | 2026-11-08 | [1267. Count Servers that Communicate](Array/1267-count-servers-that-communicate/README.md) | Accepted | cpp |
-| 2026-11-07 | [182. Duplicate Emails](Database/0182-duplicate-emails/README.md) | Accepted | mysql |
-| 2026-11-07 | [181. Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/README.md) | Accepted | mysql |
-| 2026-11-07 | [175. Combine Two Tables](Database/0175-combine-two-tables/README.md) | Accepted | mysql |
-| 2026-10-29 | [1795. Rearrange Products Table](Database/1795-rearrange-products-table/README.md) | Accepted | mysql |
-| 2026-10-29 | [1741. Find Total Time Spent by Each Employee](Database/1741-find-total-time-spent-by-each-employee/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 2 | 8 |
+| 2026-12 | 6 | 13 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -147,6 +147,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 171 | [Excel Sheet Column Number](Math/0171-excel-sheet-column-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-10-03 | 2025-10-03 |
 | 172 | [Factorial Trailing Zeroes](Math/0172-factorial-trailing-zeroes/README.md) | [Math](Math/README.md) | Medium | Solved | 5 | 2025-08-01 | 2025-08-01 |
 | 175 | [Combine Two Tables](Database/0175-combine-two-tables/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-07 | 2026-11-07 |
+| 176 | [Second Highest Salary](Database/0176-second-highest-salary/README.md) | [Database](Database/README.md) | Medium | Solved | 2 | 2026-12-16 | 2026-12-16 |
 | 181 | [Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-07 | 2026-11-07 |
 | 182 | [Duplicate Emails](Database/0182-duplicate-emails/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-07 | 2026-11-07 |
 | 183 | [Customers Who Never Order](Database/0183-customers-who-never-order/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-18 | 2026-10-18 |
@@ -223,6 +224,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1141 | [User Activity for the Past 30 Days I](Database/1141-user-activity-for-the-past-30-days-i/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-20 | 2026-10-20 |
 | 1143 | [Longest Common Subsequence](String/1143-longest-common-subsequence/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2025-11-03 | 2025-11-03 |
 | 1148 | [Article Views I](Database/1148-article-views-i/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-02 | 2026-10-02 |
+| 1174 | [Immediate Food Delivery II](Database/1174-immediate-food-delivery-ii/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-16 | 2026-12-16 |
+| 1193 | [Monthly Transactions I](Database/1193-monthly-transactions-i/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-16 | 2026-12-16 |
 | 1200 | [Minimum Absolute Difference](Array/1200-minimum-absolute-difference/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-01-26 | 2026-01-26 |
 | 1211 | [Queries Quality and Percentage](Database/1211-queries-quality-and-percentage/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-10 | 2026-10-10 |
 | 1251 | [Average Selling Price](Database/1251-average-selling-price/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-09 | 2026-10-09 |
@@ -263,6 +266,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1823 | [Find the Winner of the Circular Game](Array/1823-find-the-winner-of-the-circular-game/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2025-09-16 | 2025-09-16 |
 | 1832 | [Check if the Sentence Is Pangram](Hash-Table/1832-check-if-the-sentence-is-pangram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-08-26 | 2025-08-26 |
 | 1877 | [Minimize Maximum Pair Sum in Array](Array/1877-minimize-maximum-pair-sum-in-array/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-01-24 | 2026-01-24 |
+| 1934 | [Confirmation Rate](Database/1934-confirmation-rate/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-16 | 2026-12-16 |
 | 1935 | [Maximum Number of Words You Can Type](Hash-Table/1935-maximum-number-of-words-you-can-type/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 3 | 2025-09-15 | 2025-09-15 |
 | 1978 | [Employees Whose Manager Left the Company](Database/1978-employees-whose-manager-left-the-company/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-11 | 2026-10-11 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](Array/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-01-25 | 2026-01-25 |

@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 40 | 40 | 0 | 39 | 1 | 0 |
+| 44 | 44 | 0 | 39 | 5 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 175 | [Combine Two Tables](../Database/0175-combine-two-tables/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
+| 176 | [Second Highest Salary](../Database/0176-second-highest-salary/README.md) | Medium | Solved | 2 | mysql | 2026-12-16 |
 | 181 | [Employees Earning More Than Their Managers](../Database/0181-employees-earning-more-than-their-managers/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 182 | [Duplicate Emails](../Database/0182-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 183 | [Customers Who Never Order](../Database/0183-customers-who-never-order/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
@@ -26,6 +27,8 @@
 | 1075 | [Project Employees I](../Database/1075-project-employees-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |
 | 1141 | [User Activity for the Past 30 Days I](../Database/1141-user-activity-for-the-past-30-days-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-20 |
 | 1148 | [Article Views I](../Database/1148-article-views-i/README.md) | Easy | Solved | 2 | mysql | 2026-10-02 |
+| 1174 | [Immediate Food Delivery II](../Database/1174-immediate-food-delivery-ii/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
+| 1193 | [Monthly Transactions I](../Database/1193-monthly-transactions-i/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
 | 1211 | [Queries Quality and Percentage](../Database/1211-queries-quality-and-percentage/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
 | 1251 | [Average Selling Price](../Database/1251-average-selling-price/README.md) | Easy | Solved | 4 | mysql | 2026-10-09 |
 | 1280 | [Students and Examinations](../Database/1280-students-and-examinations/README.md) | Easy | Solved | 4 | mysql | 2026-10-05 |
@@ -46,5 +49,6 @@
 | 1757 | [Recyclable and Low Fat Products](../Database/1757-recyclable-and-low-fat-products/README.md) | Easy | Solved | 4 | mysql | 2026-09-07 |
 | 1789 | [Primary Department for Each Employee](../Database/1789-primary-department-for-each-employee/README.md) | Easy | Solved | 1 | mysql | 2026-10-12 |
 | 1795 | [Rearrange Products Table](../Database/1795-rearrange-products-table/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |
+| 1934 | [Confirmation Rate](../Database/1934-confirmation-rate/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
 | 1978 | [Employees Whose Manager Left the Company](../Database/1978-employees-whose-manager-left-the-company/README.md) | Easy | Solved | 1 | mysql | 2026-10-11 |
 | 2356 | [Number of Unique Subjects Taught by Each Teacher](../Database/2356-number-of-unique-subjects-taught-by-each-teacher/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2218092572,
+  "synced_through": 2218450211,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4703,6 +4703,79 @@
       "submissions": [
         {"id":2218091270,"status":"Runtime Error","lang":"mysql","timestamp":1797395136,"runtime":null,"memory":null},
         {"id":2218092572,"status":"Accepted","lang":"mysql","timestamp":1797395251,"runtime":"347 ms","memory":"0B"}
+      ]
+    },
+    "confirmation-rate": {
+      "id": "1934",
+      "title": "Confirmation Rate",
+      "slug": "confirmation-rate",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1934-confirmation-rate",
+      "first_attempt_at": 1797424935,
+      "last_attempt_at": 1797424935,
+      "solved_at": 1797424935,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2218409805,"status":"Accepted","lang":"mysql","timestamp":1797424935,"runtime":"767 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2218409805,"status":"Accepted","lang":"mysql","timestamp":1797424935,"runtime":"767 ms","memory":"0B"}
+      ]
+    },
+    "second-highest-salary": {
+      "id": "176",
+      "title": "Second Highest Salary",
+      "slug": "second-highest-salary",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0176-second-highest-salary",
+      "first_attempt_at": 1797426408,
+      "last_attempt_at": 1797426468,
+      "solved_at": 1797426408,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2218424056,"status":"Accepted","lang":"mysql","timestamp":1797426468,"runtime":"306 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2218423485,"status":"Accepted","lang":"mysql","timestamp":1797426408,"runtime":null,"memory":null},
+        {"id":2218424056,"status":"Accepted","lang":"mysql","timestamp":1797426468,"runtime":"306 ms","memory":"0B"}
+      ]
+    },
+    "monthly-transactions-i": {
+      "id": "1193",
+      "title": "Monthly Transactions I",
+      "slug": "monthly-transactions-i",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1193-monthly-transactions-i",
+      "first_attempt_at": 1797427111,
+      "last_attempt_at": 1797427111,
+      "solved_at": 1797427111,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2218430893,"status":"Accepted","lang":"mysql","timestamp":1797427111,"runtime":"527 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2218430893,"status":"Accepted","lang":"mysql","timestamp":1797427111,"runtime":"527 ms","memory":"0B"}
+      ]
+    },
+    "immediate-food-delivery-ii": {
+      "id": "1174",
+      "title": "Immediate Food Delivery II",
+      "slug": "immediate-food-delivery-ii",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1174-immediate-food-delivery-ii",
+      "first_attempt_at": 1797428858,
+      "last_attempt_at": 1797428858,
+      "solved_at": 1797428858,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2218450211,"status":"Accepted","lang":"mysql","timestamp":1797428858,"runtime":"651 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2218450211,"status":"Accepted","lang":"mysql","timestamp":1797428858,"runtime":"651 ms","memory":"0B"}
       ]
     }
   }
