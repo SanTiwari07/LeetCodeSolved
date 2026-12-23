@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 247 | 241 | 6 | 161 | 77 | 3 | 2026-12-16 |
+| 248 | 242 | 6 | 161 | 78 | 3 | 2026-12-23 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 120 | 115 | 5 | 65 | 52 | 3 |
-| [Database](Database/README.md) | 44 | 44 | 0 | 39 | 5 | 0 |
+| [Database](Database/README.md) | 45 | 45 | 0 | 39 | 6 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-23 | [550. Game Play Analysis IV](Database/0550-game-play-analysis-iv/README.md) | Accepted | mysql |
 | 2026-12-16 | [1174. Immediate Food Delivery II](Database/1174-immediate-food-delivery-ii/README.md) | Accepted | mysql |
 | 2026-12-16 | [1193. Monthly Transactions I](Database/1193-monthly-transactions-i/README.md) | Accepted | mysql |
 | 2026-12-16 | [176. Second Highest Salary](Database/0176-second-highest-salary/README.md) | Accepted | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-15 | [217. Contains Duplicate](Array/0217-contains-duplicate/README.md) | Accepted | cpp |
 | 2026-12-15 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | cpp |
 | 2026-11-12 | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](Array/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | Accepted | cpp |
-| 2026-11-08 | [1267. Count Servers that Communicate](Array/1267-count-servers-that-communicate/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 6 | 13 |
+| 2026-12 | 7 | 14 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -191,6 +191,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 518 | [Coin Change II](Array/0518-coin-change-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2025-10-19 | 2025-10-19 |
 | 540 | [Single Element in a Sorted Array](Array/0540-single-element-in-a-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-08-19 | 2025-08-19 |
 | 543 | [Diameter of Binary Tree](Tree/0543-diameter-of-binary-tree/README.md) | [Tree](Tree/README.md) | Easy | Solved | 5 | 2025-10-05 | 2025-10-05 |
+| 550 | [Game Play Analysis IV](Database/0550-game-play-analysis-iv/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 560 | [Subarray Sum Equals K](Array/0560-subarray-sum-equals-k/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-15 | 2026-12-15 |
 | 567 | [Permutation in String](Hash-Table/0567-permutation-in-string/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-10-20 | 2026-10-20 |
 | 570 | [Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/README.md) | [Database](Database/README.md) | Medium | Solved | 2 | 2026-12-16 | 2026-12-16 |
