@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 48 | 48 | 0 | 39 | 9 | 0 |
+| 49 | 49 | 0 | 39 | 10 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | 1075 | [Project Employees I](../Database/1075-project-employees-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |
 | 1141 | [User Activity for the Past 30 Days I](../Database/1141-user-activity-for-the-past-30-days-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-20 |
 | 1148 | [Article Views I](../Database/1148-article-views-i/README.md) | Easy | Solved | 2 | mysql | 2026-10-02 |
+| 1164 | [Product Price at a Given Date](../Database/1164-product-price-at-a-given-date/README.md) | Medium | Solved | 1 | mysql | 2026-12-24 |
 | 1174 | [Immediate Food Delivery II](../Database/1174-immediate-food-delivery-ii/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
 | 1193 | [Monthly Transactions I](../Database/1193-monthly-transactions-i/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
 | 1211 | [Queries Quality and Percentage](../Database/1211-queries-quality-and-percentage/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |

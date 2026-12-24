@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 251 | 245 | 6 | 161 | 81 | 3 | 2026-12-23 |
+| 252 | 246 | 6 | 161 | 82 | 3 | 2026-12-24 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 120 | 115 | 5 | 65 | 52 | 3 |
-| [Database](Database/README.md) | 48 | 48 | 0 | 39 | 9 | 0 |
+| [Database](Database/README.md) | 49 | 49 | 0 | 39 | 10 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-24 | [1164. Product Price at a Given Date](Database/1164-product-price-at-a-given-date/README.md) | Accepted | mysql |
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Accepted | mysql |
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Accepted | mysql |
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Wrong Answer | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-16 | [1934. Confirmation Rate](Database/1934-confirmation-rate/README.md) | Accepted | mysql |
 | 2026-12-16 | [570. Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/README.md) | Accepted | mysql |
 | 2026-12-16 | [570. Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/README.md) | Runtime Error | mysql |
-| 2026-12-16 | [1211. Queries Quality and Percentage](Database/1211-queries-quality-and-percentage/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 10 | 20 |
+| 2026-12 | 11 | 21 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -228,6 +228,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1141 | [User Activity for the Past 30 Days I](Database/1141-user-activity-for-the-past-30-days-i/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-20 | 2026-10-20 |
 | 1143 | [Longest Common Subsequence](String/1143-longest-common-subsequence/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2025-11-03 | 2025-11-03 |
 | 1148 | [Article Views I](Database/1148-article-views-i/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-02 | 2026-10-02 |
+| 1164 | [Product Price at a Given Date](Database/1164-product-price-at-a-given-date/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-24 | 2026-12-24 |
 | 1174 | [Immediate Food Delivery II](Database/1174-immediate-food-delivery-ii/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-16 | 2026-12-16 |
 | 1193 | [Monthly Transactions I](Database/1193-monthly-transactions-i/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-16 | 2026-12-16 |
 | 1200 | [Minimum Absolute Difference](Array/1200-minimum-absolute-difference/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2026-01-26 | 2026-01-26 |

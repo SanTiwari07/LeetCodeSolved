@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2223526516,
+  "synced_through": 2223935510,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4851,6 +4851,24 @@
         {"id":2223525705,"status":"Wrong Answer","lang":"mysql","timestamp":1798050067,"runtime":null,"memory":null},
         {"id":2223526202,"status":"Accepted","lang":"mysql","timestamp":1798050106,"runtime":null,"memory":null},
         {"id":2223526516,"status":"Accepted","lang":"mysql","timestamp":1798050132,"runtime":"590 ms","memory":"0B"}
+      ]
+    },
+    "product-price-at-a-given-date": {
+      "id": "1164",
+      "title": "Product Price at a Given Date",
+      "slug": "product-price-at-a-given-date",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1164-product-price-at-a-given-date",
+      "first_attempt_at": 1798110358,
+      "last_attempt_at": 1798110358,
+      "solved_at": 1798110358,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2223935510,"status":"Accepted","lang":"mysql","timestamp":1798110358,"runtime":"461 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2223935510,"status":"Accepted","lang":"mysql","timestamp":1798110358,"runtime":"461 ms","memory":"0B"}
       ]
     }
   }
