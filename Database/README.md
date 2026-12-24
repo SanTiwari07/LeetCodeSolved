@@ -4,12 +4,13 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 45 | 45 | 0 | 39 | 6 | 0 |
+| 48 | 48 | 0 | 39 | 9 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 175 | [Combine Two Tables](../Database/0175-combine-two-tables/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 176 | [Second Highest Salary](../Database/0176-second-highest-salary/README.md) | Medium | Solved | 2 | mysql | 2026-12-16 |
+| 180 | [Consecutive Numbers](../Database/0180-consecutive-numbers/README.md) | Medium | Solved | 3 | mysql | 2026-12-23 |
 | 181 | [Employees Earning More Than Their Managers](../Database/0181-employees-earning-more-than-their-managers/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 182 | [Duplicate Emails](../Database/0182-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 183 | [Customers Who Never Order](../Database/0183-customers-who-never-order/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
@@ -24,7 +25,9 @@
 | 610 | [Triangle Judgement](../Database/0610-triangle-judgement/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
 | 619 | [Biggest Single Number](../Database/0619-biggest-single-number/README.md) | Easy | Solved | 4 | mysql | 2026-10-10 |
 | 620 | [Not Boring Movies](../Database/0620-not-boring-movies/README.md) | Easy | Solved | 2 | mysql | 2026-10-08 |
+| 1045 | [Customers Who Bought All Products](../Database/1045-customers-who-bought-all-products/README.md) | Medium | Solved | 1 | mysql | 2026-12-23 |
 | 1068 | [Product Sales Analysis I](../Database/1068-product-sales-analysis-i/README.md) | Easy | Solved | 3 | mysql | 2026-10-03 |
+| 1070 | [Product Sales Analysis III](../Database/1070-product-sales-analysis-iii/README.md) | Medium | Solved | 1 | mysql | 2026-12-23 |
 | 1075 | [Project Employees I](../Database/1075-project-employees-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |
 | 1141 | [User Activity for the Past 30 Days I](../Database/1141-user-activity-for-the-past-30-days-i/README.md) | Easy | Solved | 1 | mysql | 2026-10-20 |
 | 1148 | [Article Views I](../Database/1148-article-views-i/README.md) | Easy | Solved | 2 | mysql | 2026-10-02 |

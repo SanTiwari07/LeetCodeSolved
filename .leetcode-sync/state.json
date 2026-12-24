@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2223499074,
+  "synced_through": 2223526516,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4795,6 +4795,62 @@
       "submissions": [
         {"id":2223338037,"status":"Accepted","lang":"mysql","timestamp":1798034020,"runtime":"609 ms","memory":"0B"},
         {"id":2223499074,"status":"Accepted","lang":"mysql","timestamp":1798047791,"runtime":"577 ms","memory":"0B"}
+      ]
+    },
+    "product-sales-analysis-iii": {
+      "id": "1070",
+      "title": "Product Sales Analysis III",
+      "slug": "product-sales-analysis-iii",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1070-product-sales-analysis-iii",
+      "first_attempt_at": 1798048372,
+      "last_attempt_at": 1798048372,
+      "solved_at": 1798048372,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2223506048,"status":"Accepted","lang":"mysql","timestamp":1798048372,"runtime":"758 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2223506048,"status":"Accepted","lang":"mysql","timestamp":1798048372,"runtime":"758 ms","memory":"0B"}
+      ]
+    },
+    "customers-who-bought-all-products": {
+      "id": "1045",
+      "title": "Customers Who Bought All Products",
+      "slug": "customers-who-bought-all-products",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1045-customers-who-bought-all-products",
+      "first_attempt_at": 1798049493,
+      "last_attempt_at": 1798049493,
+      "solved_at": 1798049493,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2223518939,"status":"Accepted","lang":"mysql","timestamp":1798049493,"runtime":"547 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2223518939,"status":"Accepted","lang":"mysql","timestamp":1798049493,"runtime":"547 ms","memory":"0B"}
+      ]
+    },
+    "consecutive-numbers": {
+      "id": "180",
+      "title": "Consecutive Numbers",
+      "slug": "consecutive-numbers",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0180-consecutive-numbers",
+      "first_attempt_at": 1798050067,
+      "last_attempt_at": 1798050132,
+      "solved_at": 1798050106,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2223526516,"status":"Accepted","lang":"mysql","timestamp":1798050132,"runtime":"590 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2223525705,"status":"Wrong Answer","lang":"mysql","timestamp":1798050067,"runtime":null,"memory":null},
+        {"id":2223526202,"status":"Accepted","lang":"mysql","timestamp":1798050106,"runtime":null,"memory":null},
+        {"id":2223526516,"status":"Accepted","lang":"mysql","timestamp":1798050132,"runtime":"590 ms","memory":"0B"}
       ]
     }
   }
