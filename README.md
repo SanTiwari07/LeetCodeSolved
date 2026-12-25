@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 255 | 249 | 6 | 163 | 83 | 3 | 2026-12-25 |
+| 256 | 250 | 6 | 164 | 83 | 3 | 2026-12-25 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 122 | 117 | 5 | 67 | 52 | 3 |
+| [Array](Array/README.md) | 123 | 118 | 5 | 68 | 52 | 3 |
 | [Database](Database/README.md) | 50 | 50 | 0 | 39 | 11 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-25 | [1480. Running Sum of 1d Array](Array/1480-running-sum-of-1d-array/README.md) | Accepted | cpp |
 | 2026-12-25 | [1920. Build Array from Permutation](Array/1920-build-array-from-permutation/README.md) | Accepted | cpp |
 | 2026-12-25 | [1929. Concatenation of Array](Array/1929-concatenation-of-array/README.md) | Accepted | cpp |
 | 2026-12-25 | [1204. Last Person to Fit in the Bus](Database/1204-last-person-to-fit-in-the-bus/README.md) | Accepted | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-16 | [1174. Immediate Food Delivery II](Database/1174-immediate-food-delivery-ii/README.md) | Accepted | mysql |
 | 2026-12-16 | [1193. Monthly Transactions I](Database/1193-monthly-transactions-i/README.md) | Accepted | mysql |
 | 2026-12-16 | [176. Second Highest Salary](Database/0176-second-highest-salary/README.md) | Accepted | mysql |
-| 2026-12-16 | [176. Second Highest Salary](Database/0176-second-highest-salary/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 14 | 24 |
+| 2026-12 | 15 | 25 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -246,6 +246,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1378 | [Replace Employee ID With The Unique Identifier](Database/1378-replace-employee-id-with-the-unique-identifier/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-03 | 2026-10-03 |
 | 1407 | [Top Travellers](Database/1407-top-travellers/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-29 | 2026-10-29 |
 | 1464 | [Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-27 | 2026-07-27 |
+| 1480 | [Running Sum of 1d Array](Array/1480-running-sum-of-1d-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-25 | 2026-12-25 |
 | 1484 | [Group Sold Products By The Date](Database/1484-group-sold-products-by-the-date/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-20 | 2026-10-20 |
 | 1486 | [XOR Operation in an Array](Math/1486-xor-operation-in-an-array/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-09-05 | 2025-09-05 |
 | 1504 | [Count Submatrices With All Ones](Array/1504-count-submatrices-with-all-ones/README.md) | [Array](Array/README.md) | Medium | Attempted | 1 | 2025-08-21 | - |

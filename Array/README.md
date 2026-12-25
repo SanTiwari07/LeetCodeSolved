@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 122 | 117 | 5 | 67 | 52 | 3 |
+| 123 | 118 | 5 | 68 | 52 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -83,6 +83,7 @@
 | 1283 | [Find the Smallest Divisor Given a Threshold](../Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Medium | Solved | 3 | cpp | 2025-09-28 |
 | 1304 | [Find N Unique Integers Sum up to Zero](../Array/1304-find-n-unique-integers-sum-up-to-zero/README.md) | Easy | Solved | 1 | cpp | 2026-01-28 |
 | 1464 | [Maximum Product of Two Elements in an Array](../Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Easy | Solved | 1 | cpp | 2026-07-27 |
+| 1480 | [Running Sum of 1d Array](../Array/1480-running-sum-of-1d-array/README.md) | Easy | Solved | 1 | cpp | 2026-12-25 |
 | 1504 | [Count Submatrices With All Ones](../Array/1504-count-submatrices-with-all-ones/README.md) | Medium | Attempted | 1 | cpp | - |
 | 1539 | [Kth Missing Positive Number](../Array/1539-kth-missing-positive-number/README.md) | Easy | Solved | 1 | cpp | 2025-08-19 |
 | 1550 | [Three Consecutive Odds](../Array/1550-three-consecutive-odds/README.md) | Easy | Solved | 1 | cpp | 2025-08-30 |

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224673091,
+  "synced_through": 2224675879,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4923,6 +4923,24 @@
       },
       "submissions": [
         {"id":2224673091,"status":"Accepted","lang":"cpp","timestamp":1798215464,"runtime":"0 ms","memory":"20.9 MB"}
+      ]
+    },
+    "running-sum-of-1d-array": {
+      "id": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/1480-running-sum-of-1d-array",
+      "first_attempt_at": 1798215732,
+      "last_attempt_at": 1798215732,
+      "solved_at": 1798215732,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224675879,"status":"Accepted","lang":"cpp","timestamp":1798215732,"runtime":"0 ms","memory":"12.4 MB"}
+      },
+      "submissions": [
+        {"id":2224675879,"status":"Accepted","lang":"cpp","timestamp":1798215732,"runtime":"0 ms","memory":"12.4 MB"}
       ]
     }
   }
