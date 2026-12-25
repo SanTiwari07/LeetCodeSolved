@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2223935510,
+  "synced_through": 2224622471,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4869,6 +4869,24 @@
       },
       "submissions": [
         {"id":2223935510,"status":"Accepted","lang":"mysql","timestamp":1798110358,"runtime":"461 ms","memory":"0B"}
+      ]
+    },
+    "last-person-to-fit-in-the-bus": {
+      "id": "1204",
+      "title": "Last Person to Fit in the Bus",
+      "slug": "last-person-to-fit-in-the-bus",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1204-last-person-to-fit-in-the-bus",
+      "first_attempt_at": 1798210198,
+      "last_attempt_at": 1798210198,
+      "solved_at": 1798210198,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2224622471,"status":"Accepted","lang":"mysql","timestamp":1798210198,"runtime":"1007 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2224622471,"status":"Accepted","lang":"mysql","timestamp":1798210198,"runtime":"1007 ms","memory":"0B"}
       ]
     }
   }

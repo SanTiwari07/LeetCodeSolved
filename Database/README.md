@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 49 | 49 | 0 | 39 | 10 | 0 |
+| 50 | 50 | 0 | 39 | 11 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | 1164 | [Product Price at a Given Date](../Database/1164-product-price-at-a-given-date/README.md) | Medium | Solved | 1 | mysql | 2026-12-24 |
 | 1174 | [Immediate Food Delivery II](../Database/1174-immediate-food-delivery-ii/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
 | 1193 | [Monthly Transactions I](../Database/1193-monthly-transactions-i/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
+| 1204 | [Last Person to Fit in the Bus](../Database/1204-last-person-to-fit-in-the-bus/README.md) | Medium | Solved | 1 | mysql | 2026-12-25 |
 | 1211 | [Queries Quality and Percentage](../Database/1211-queries-quality-and-percentage/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
 | 1251 | [Average Selling Price](../Database/1251-average-selling-price/README.md) | Easy | Solved | 4 | mysql | 2026-10-09 |
 | 1280 | [Students and Examinations](../Database/1280-students-and-examinations/README.md) | Easy | Solved | 4 | mysql | 2026-10-05 |
