@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224622471,
+  "synced_through": 2224648308,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4887,6 +4887,24 @@
       },
       "submissions": [
         {"id":2224622471,"status":"Accepted","lang":"mysql","timestamp":1798210198,"runtime":"1007 ms","memory":"0B"}
+      ]
+    },
+    "concatenation-of-array": {
+      "id": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Simulation"],
+      "topic": "Array",
+      "dir": "Array/1929-concatenation-of-array",
+      "first_attempt_at": 1798212955,
+      "last_attempt_at": 1798212955,
+      "solved_at": 1798212955,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224648308,"status":"Accepted","lang":"cpp","timestamp":1798212955,"runtime":"0 ms","memory":"17.1 MB"}
+      },
+      "submissions": [
+        {"id":2224648308,"status":"Accepted","lang":"cpp","timestamp":1798212955,"runtime":"0 ms","memory":"17.1 MB"}
       ]
     }
   }

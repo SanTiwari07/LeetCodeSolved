@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 120 | 115 | 5 | 65 | 52 | 3 |
+| 121 | 116 | 5 | 66 | 52 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -91,6 +91,7 @@
 | 1822 | [Sign of the Product of an Array](../Array/1822-sign-of-the-product-of-an-array/README.md) | Easy | Solved | 3 | cpp | 2025-08-31 |
 | 1823 | [Find the Winner of the Circular Game](../Array/1823-find-the-winner-of-the-circular-game/README.md) | Medium | Solved | 2 | cpp | 2025-09-16 |
 | 1877 | [Minimize Maximum Pair Sum in Array](../Array/1877-minimize-maximum-pair-sum-in-array/README.md) | Medium | Solved | 1 | cpp | 2026-01-24 |
+| 1929 | [Concatenation of Array](../Array/1929-concatenation-of-array/README.md) | Easy | Solved | 1 | cpp | 2026-12-25 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](../Array/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md) | Easy | Solved | 3 | cpp | 2026-01-25 |
 | 2011 | [Final Value of Variable After Performing Operations](../Array/2011-final-value-of-variable-after-performing-operations/README.md) | Easy | Solved | 2 | cpp | 2025-10-20 |
 | 2043 | [Simple Bank System](../Array/2043-simple-bank-system/README.md) | Medium | Solved | 3 | cpp | 2025-10-26 |
