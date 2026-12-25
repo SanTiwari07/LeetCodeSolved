@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224648308,
+  "synced_through": 2224673091,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4905,6 +4905,24 @@
       },
       "submissions": [
         {"id":2224648308,"status":"Accepted","lang":"cpp","timestamp":1798212955,"runtime":"0 ms","memory":"17.1 MB"}
+      ]
+    },
+    "build-array-from-permutation": {
+      "id": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "difficulty": "Easy",
+      "tags": ["Array","Simulation"],
+      "topic": "Array",
+      "dir": "Array/1920-build-array-from-permutation",
+      "first_attempt_at": 1798215464,
+      "last_attempt_at": 1798215464,
+      "solved_at": 1798215464,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224673091,"status":"Accepted","lang":"cpp","timestamp":1798215464,"runtime":"0 ms","memory":"20.9 MB"}
+      },
+      "submissions": [
+        {"id":2224673091,"status":"Accepted","lang":"cpp","timestamp":1798215464,"runtime":"0 ms","memory":"20.9 MB"}
       ]
     }
   }
