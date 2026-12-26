@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 50 | 50 | 0 | 39 | 11 | 0 |
+| 51 | 51 | 0 | 39 | 12 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | 610 | [Triangle Judgement](../Database/0610-triangle-judgement/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
 | 619 | [Biggest Single Number](../Database/0619-biggest-single-number/README.md) | Easy | Solved | 4 | mysql | 2026-10-10 |
 | 620 | [Not Boring Movies](../Database/0620-not-boring-movies/README.md) | Easy | Solved | 2 | mysql | 2026-10-08 |
+| 626 | [Exchange Seats](../Database/0626-exchange-seats/README.md) | Medium | Solved | 1 | mysql | 2026-12-26 |
 | 1045 | [Customers Who Bought All Products](../Database/1045-customers-who-bought-all-products/README.md) | Medium | Solved | 1 | mysql | 2026-12-23 |
 | 1068 | [Product Sales Analysis I](../Database/1068-product-sales-analysis-i/README.md) | Easy | Solved | 3 | mysql | 2026-10-03 |
 | 1070 | [Product Sales Analysis III](../Database/1070-product-sales-analysis-iii/README.md) | Medium | Solved | 1 | mysql | 2026-12-23 |

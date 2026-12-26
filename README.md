@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 256 | 250 | 6 | 164 | 83 | 3 | 2026-12-25 |
+| 257 | 251 | 6 | 164 | 84 | 3 | 2026-12-26 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 123 | 118 | 5 | 68 | 52 | 3 |
-| [Database](Database/README.md) | 50 | 50 | 0 | 39 | 11 | 0 |
+| [Database](Database/README.md) | 51 | 51 | 0 | 39 | 12 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-26 | [626. Exchange Seats](Database/0626-exchange-seats/README.md) | Accepted | mysql |
 | 2026-12-25 | [1480. Running Sum of 1d Array](Array/1480-running-sum-of-1d-array/README.md) | Accepted | cpp |
 | 2026-12-25 | [1920. Build Array from Permutation](Array/1920-build-array-from-permutation/README.md) | Accepted | cpp |
 | 2026-12-25 | [1929. Concatenation of Array](Array/1929-concatenation-of-array/README.md) | Accepted | cpp |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [550. Game Play Analysis IV](Database/0550-game-play-analysis-iv/README.md) | Accepted | mysql |
 | 2026-12-16 | [1174. Immediate Food Delivery II](Database/1174-immediate-food-delivery-ii/README.md) | Accepted | mysql |
 | 2026-12-16 | [1193. Monthly Transactions I](Database/1193-monthly-transactions-i/README.md) | Accepted | mysql |
-| 2026-12-16 | [176. Second Highest Salary](Database/0176-second-highest-salary/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 15 | 25 |
+| 2026-12 | 16 | 26 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -203,6 +203,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 610 | [Triangle Judgement](Database/0610-triangle-judgement/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-10 | 2026-10-10 |
 | 619 | [Biggest Single Number](Database/0619-biggest-single-number/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-10 | 2026-10-10 |
 | 620 | [Not Boring Movies](Database/0620-not-boring-movies/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-08 | 2026-10-08 |
+| 626 | [Exchange Seats](Database/0626-exchange-seats/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-26 | 2026-12-26 |
 | 628 | [Maximum Product of Three Numbers](Array/0628-maximum-product-of-three-numbers/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-01-23 | 2026-01-23 |
 | 657 | [Robot Return to Origin](String/0657-robot-return-to-origin/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2025-09-18 | 2025-09-18 |
 | 682 | [Baseball Game](Array/0682-baseball-game/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-08-23 | 2025-08-23 |

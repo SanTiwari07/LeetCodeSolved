@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224675879,
+  "synced_through": 2225194680,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4941,6 +4941,24 @@
       },
       "submissions": [
         {"id":2224675879,"status":"Accepted","lang":"cpp","timestamp":1798215732,"runtime":"0 ms","memory":"12.4 MB"}
+      ]
+    },
+    "exchange-seats": {
+      "id": "626",
+      "title": "Exchange Seats",
+      "slug": "exchange-seats",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0626-exchange-seats",
+      "first_attempt_at": 1798291175,
+      "last_attempt_at": 1798291175,
+      "solved_at": 1798291175,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2225194680,"status":"Accepted","lang":"mysql","timestamp":1798291175,"runtime":"278 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2225194680,"status":"Accepted","lang":"mysql","timestamp":1798291175,"runtime":"278 ms","memory":"0B"}
       ]
     }
   }
