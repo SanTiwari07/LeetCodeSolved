@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 53 | 53 | 0 | 39 | 14 | 0 |
+| 54 | 54 | 0 | 39 | 15 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | 1211 | [Queries Quality and Percentage](../Database/1211-queries-quality-and-percentage/README.md) | Easy | Solved | 2 | mysql | 2026-10-10 |
 | 1251 | [Average Selling Price](../Database/1251-average-selling-price/README.md) | Easy | Solved | 4 | mysql | 2026-10-09 |
 | 1280 | [Students and Examinations](../Database/1280-students-and-examinations/README.md) | Easy | Solved | 4 | mysql | 2026-10-05 |
+| 1321 | [Restaurant Growth](../Database/1321-restaurant-growth/README.md) | Medium | Solved | 1 | mysql | 2026-12-26 |
 | 1327 | [List the Products Ordered in a Period](../Database/1327-list-the-products-ordered-in-a-period/README.md) | Easy | Solved | 1 | mysql | 2026-10-25 |
 | 1341 | [Movie Rating](../Database/1341-movie-rating/README.md) | Medium | Solved | 1 | mysql | 2026-12-26 |
 | 1378 | [Replace Employee ID With The Unique Identifier](../Database/1378-replace-employee-id-with-the-unique-identifier/README.md) | Easy | Solved | 2 | mysql | 2026-10-03 |

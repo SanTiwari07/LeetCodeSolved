@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2225222326,
+  "synced_through": 2225254278,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4995,6 +4995,24 @@
       },
       "submissions": [
         {"id":2225222326,"status":"Accepted","lang":"mysql","timestamp":1798293824,"runtime":"1581 ms","memory":"0B"}
+      ]
+    },
+    "restaurant-growth": {
+      "id": "1321",
+      "title": "Restaurant Growth",
+      "slug": "restaurant-growth",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1321-restaurant-growth",
+      "first_attempt_at": 1798296899,
+      "last_attempt_at": 1798296899,
+      "solved_at": 1798296899,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2225254278,"status":"Accepted","lang":"mysql","timestamp":1798296899,"runtime":"542 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2225254278,"status":"Accepted","lang":"mysql","timestamp":1798296899,"runtime":"542 ms","memory":"0B"}
       ]
     }
   }

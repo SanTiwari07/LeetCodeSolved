@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 259 | 253 | 6 | 164 | 86 | 3 | 2026-12-26 |
+| 260 | 254 | 6 | 164 | 87 | 3 | 2026-12-26 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 123 | 118 | 5 | 68 | 52 | 3 |
-| [Database](Database/README.md) | 53 | 53 | 0 | 39 | 14 | 0 |
+| [Database](Database/README.md) | 54 | 54 | 0 | 39 | 15 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-26 | [1321. Restaurant Growth](Database/1321-restaurant-growth/README.md) | Accepted | mysql |
 | 2026-12-26 | [1907. Count Salary Categories](Database/1907-count-salary-categories/README.md) | Accepted | mysql |
 | 2026-12-26 | [1341. Movie Rating](Database/1341-movie-rating/README.md) | Accepted | mysql |
 | 2026-12-26 | [626. Exchange Seats](Database/0626-exchange-seats/README.md) | Accepted | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [1045. Customers Who Bought All Products](Database/1045-customers-who-bought-all-products/README.md) | Accepted | mysql |
 | 2026-12-23 | [1070. Product Sales Analysis III](Database/1070-product-sales-analysis-iii/README.md) | Accepted | mysql |
 | 2026-12-23 | [550. Game Play Analysis IV](Database/0550-game-play-analysis-iv/README.md) | Accepted | mysql |
-| 2026-12-23 | [550. Game Play Analysis IV](Database/0550-game-play-analysis-iv/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 18 | 28 |
+| 2026-12 | 19 | 29 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -242,6 +242,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1283 | [Find the Smallest Divisor Given a Threshold](Array/1283-find-the-smallest-divisor-given-a-threshold/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-09-28 | 2025-09-28 |
 | 1290 | [Convert Binary Number in a Linked List to Integer](Linked-List/1290-convert-binary-number-in-a-linked-list-to-integer/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 2 | 2025-11-01 | 2025-11-01 |
 | 1304 | [Find N Unique Integers Sum up to Zero](Array/1304-find-n-unique-integers-sum-up-to-zero/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-28 | 2026-01-28 |
+| 1321 | [Restaurant Growth](Database/1321-restaurant-growth/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-26 | 2026-12-26 |
 | 1325 | [Delete Leaves With a Given Value](Tree/1325-delete-leaves-with-a-given-value/README.md) | [Tree](Tree/README.md) | Medium | Solved | 2 | 2025-09-30 | 2025-09-30 |
 | 1327 | [List the Products Ordered in a Period](Database/1327-list-the-products-ordered-in-a-period/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-25 | 2026-10-25 |
 | 1341 | [Movie Rating](Database/1341-movie-rating/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-26 | 2026-12-26 |
