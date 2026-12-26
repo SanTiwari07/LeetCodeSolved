@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2225212751,
+  "synced_through": 2225222326,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -4977,6 +4977,24 @@
       },
       "submissions": [
         {"id":2225212751,"status":"Accepted","lang":"mysql","timestamp":1798292910,"runtime":"999 ms","memory":"0B"}
+      ]
+    },
+    "count-salary-categories": {
+      "id": "1907",
+      "title": "Count Salary Categories",
+      "slug": "count-salary-categories",
+      "difficulty": "Medium",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/1907-count-salary-categories",
+      "first_attempt_at": 1798293824,
+      "last_attempt_at": 1798293824,
+      "solved_at": 1798293824,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2225222326,"status":"Accepted","lang":"mysql","timestamp":1798293824,"runtime":"1581 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2225222326,"status":"Accepted","lang":"mysql","timestamp":1798293824,"runtime":"1581 ms","memory":"0B"}
       ]
     }
   }

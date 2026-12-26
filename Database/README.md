@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 52 | 52 | 0 | 39 | 13 | 0 |
+| 53 | 53 | 0 | 39 | 14 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | 1757 | [Recyclable and Low Fat Products](../Database/1757-recyclable-and-low-fat-products/README.md) | Easy | Solved | 4 | mysql | 2026-09-07 |
 | 1789 | [Primary Department for Each Employee](../Database/1789-primary-department-for-each-employee/README.md) | Easy | Solved | 1 | mysql | 2026-10-12 |
 | 1795 | [Rearrange Products Table](../Database/1795-rearrange-products-table/README.md) | Easy | Solved | 1 | mysql | 2026-10-29 |
+| 1907 | [Count Salary Categories](../Database/1907-count-salary-categories/README.md) | Medium | Solved | 1 | mysql | 2026-12-26 |
 | 1934 | [Confirmation Rate](../Database/1934-confirmation-rate/README.md) | Medium | Solved | 1 | mysql | 2026-12-16 |
 | 1978 | [Employees Whose Manager Left the Company](../Database/1978-employees-whose-manager-left-the-company/README.md) | Easy | Solved | 1 | mysql | 2026-10-11 |
 | 2356 | [Number of Unique Subjects Taught by Each Teacher](../Database/2356-number-of-unique-subjects-taught-by-each-teacher/README.md) | Easy | Solved | 1 | mysql | 2026-10-10 |
