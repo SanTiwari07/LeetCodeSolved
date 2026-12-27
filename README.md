@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 260 | 254 | 6 | 164 | 87 | 3 | 2026-12-26 |
+| 261 | 255 | 6 | 164 | 88 | 3 | 2026-12-27 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 123 | 118 | 5 | 68 | 52 | 3 |
-| [Database](Database/README.md) | 54 | 54 | 0 | 39 | 15 | 0 |
+| [Database](Database/README.md) | 55 | 55 | 0 | 39 | 16 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-27 | [602. Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Accepted | mysql |
 | 2026-12-26 | [1321. Restaurant Growth](Database/1321-restaurant-growth/README.md) | Accepted | mysql |
 | 2026-12-26 | [1907. Count Salary Categories](Database/1907-count-salary-categories/README.md) | Accepted | mysql |
 | 2026-12-26 | [1341. Movie Rating](Database/1341-movie-rating/README.md) | Accepted | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Wrong Answer | mysql |
 | 2026-12-23 | [1045. Customers Who Bought All Products](Database/1045-customers-who-bought-all-products/README.md) | Accepted | mysql |
 | 2026-12-23 | [1070. Product Sales Analysis III](Database/1070-product-sales-analysis-iii/README.md) | Accepted | mysql |
-| 2026-12-23 | [550. Game Play Analysis IV](Database/0550-game-play-analysis-iv/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 19 | 29 |
+| 2026-12 | 20 | 30 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -200,6 +200,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 584 | [Find Customer Referee](Database/0584-find-customer-referee/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-09-07 | 2026-09-07 |
 | 595 | [Big Countries](Database/0595-big-countries/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-03 | 2026-10-03 |
 | 596 | [Classes With at Least 5 Students](Database/0596-classes-with-at-least-5-students/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-10 | 2026-10-10 |
+| 602 | [Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-27 | 2026-12-27 |
 | 610 | [Triangle Judgement](Database/0610-triangle-judgement/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-10 | 2026-10-10 |
 | 619 | [Biggest Single Number](Database/0619-biggest-single-number/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-10 | 2026-10-10 |
 | 620 | [Not Boring Movies](Database/0620-not-boring-movies/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-08 | 2026-10-08 |
