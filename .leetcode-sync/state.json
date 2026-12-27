@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2225920639,
+  "synced_through": 2225920916,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -5042,13 +5042,14 @@
       "topic": "Database",
       "dir": "Database/0585-investments-in-2016",
       "first_attempt_at": 1798375345,
-      "last_attempt_at": 1798375345,
-      "solved_at": null,
+      "last_attempt_at": 1798375377,
+      "solved_at": 1798375377,
       "languages": {
-        "mysql": {"file":"solution.sql","id":2225920639,"status":"Runtime Error","lang":"mysql","timestamp":1798375345,"runtime":null,"memory":null}
+        "mysql": {"file":"solution.sql","id":2225920916,"status":"Accepted","lang":"mysql","timestamp":1798375377,"runtime":"471 ms","memory":"0B"}
       },
       "submissions": [
-        {"id":2225920639,"status":"Runtime Error","lang":"mysql","timestamp":1798375345,"runtime":null,"memory":null}
+        {"id":2225920639,"status":"Runtime Error","lang":"mysql","timestamp":1798375345,"runtime":null,"memory":null},
+        {"id":2225920916,"status":"Accepted","lang":"mysql","timestamp":1798375377,"runtime":"471 ms","memory":"0B"}
       ]
     }
   }

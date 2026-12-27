@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Attempted | 1 | 2026-12-27 | - |
+| Medium | Solved | 2 | 2026-12-27 | 2026-12-27 |
 
 **Topics:** Database
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [mysql](solution.sql) | Runtime Error | - | - | 2026-12-27 |
+| [mysql](solution.sql) | Accepted | 471 ms | 0B | 2026-12-27 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | Accepted | mysql | 471 ms | 0B |
 | 2026-12-27 | Runtime Error | mysql | - | - |
 
 ## Problem

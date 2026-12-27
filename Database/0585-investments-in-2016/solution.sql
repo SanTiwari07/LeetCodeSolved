@@ -6,7 +6,7 @@ WHERE tiv_2015 IN(
     group by tiv_2015
     having count(*) > 1
 ) AND
-WHERE (lat , lon) IN(
+ (lat , lon) IN(
     Select lat , lon
     FROM Insurance
     GROUP by lat , lon 
