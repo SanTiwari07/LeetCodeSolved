@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2225920916,
+  "synced_through": 2225939253,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -5050,6 +5050,24 @@
       "submissions": [
         {"id":2225920639,"status":"Runtime Error","lang":"mysql","timestamp":1798375345,"runtime":null,"memory":null},
         {"id":2225920916,"status":"Accepted","lang":"mysql","timestamp":1798375377,"runtime":"471 ms","memory":"0B"}
+      ]
+    },
+    "department-top-three-salaries": {
+      "id": "185",
+      "title": "Department Top Three Salaries",
+      "slug": "department-top-three-salaries",
+      "difficulty": "Hard",
+      "tags": ["Database"],
+      "topic": "Database",
+      "dir": "Database/0185-department-top-three-salaries",
+      "first_attempt_at": 1798377184,
+      "last_attempt_at": 1798377184,
+      "solved_at": 1798377184,
+      "languages": {
+        "mysql": {"file":"solution.sql","id":2225939253,"status":"Accepted","lang":"mysql","timestamp":1798377184,"runtime":"1472 ms","memory":"0B"}
+      },
+      "submissions": [
+        {"id":2225939253,"status":"Accepted","lang":"mysql","timestamp":1798377184,"runtime":"1472 ms","memory":"0B"}
       ]
     }
   }

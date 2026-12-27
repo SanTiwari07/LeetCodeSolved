@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 56 | 56 | 0 | 39 | 17 | 0 |
+| 57 | 57 | 0 | 39 | 17 | 1 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | 181 | [Employees Earning More Than Their Managers](../Database/0181-employees-earning-more-than-their-managers/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 182 | [Duplicate Emails](../Database/0182-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-11-07 |
 | 183 | [Customers Who Never Order](../Database/0183-customers-who-never-order/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
+| 185 | [Department Top Three Salaries](../Database/0185-department-top-three-salaries/README.md) | Hard | Solved | 1 | mysql | 2026-12-27 |
 | 196 | [Delete Duplicate Emails](../Database/0196-delete-duplicate-emails/README.md) | Easy | Solved | 1 | mysql | 2026-10-18 |
 | 197 | [Rising Temperature](../Database/0197-rising-temperature/README.md) | Easy | Solved | 3 | mysql | 2026-10-03 |
 | 550 | [Game Play Analysis IV](../Database/0550-game-play-analysis-iv/README.md) | Medium | Solved | 2 | mysql | 2026-12-23 |

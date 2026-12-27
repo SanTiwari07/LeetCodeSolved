@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 262 | 256 | 6 | 164 | 89 | 3 | 2026-12-27 |
+| 263 | 257 | 6 | 164 | 89 | 4 | 2026-12-27 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 123 | 118 | 5 | 68 | 52 | 3 |
-| [Database](Database/README.md) | 56 | 56 | 0 | 39 | 17 | 0 |
+| [Database](Database/README.md) | 57 | 57 | 0 | 39 | 17 | 1 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-27 | [185. Department Top Three Salaries](Database/0185-department-top-three-salaries/README.md) | Accepted | mysql |
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Accepted | mysql |
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Runtime Error | mysql |
 | 2026-12-27 | [602. Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Accepted | mysql |
@@ -51,13 +52,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-24 | [1164. Product Price at a Given Date](Database/1164-product-price-at-a-given-date/README.md) | Accepted | mysql |
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Accepted | mysql |
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Accepted | mysql |
-| 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Wrong Answer | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 21 | 32 |
+| 2026-12 | 22 | 33 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -152,6 +152,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 181 | [Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-07 | 2026-11-07 |
 | 182 | [Duplicate Emails](Database/0182-duplicate-emails/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-07 | 2026-11-07 |
 | 183 | [Customers Who Never Order](Database/0183-customers-who-never-order/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-18 | 2026-10-18 |
+| 185 | [Department Top Three Salaries](Database/0185-department-top-three-salaries/README.md) | [Database](Database/README.md) | Hard | Solved | 1 | 2026-12-27 | 2026-12-27 |
 | 189 | [Rotate Array](Array/0189-rotate-array/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-07-27 | 2025-07-27 |
 | 191 | [Number of 1 Bits](Bit-Manipulation/0191-number-of-1-bits/README.md) | [Bit Manipulation](Bit-Manipulation/README.md) | Easy | Solved | 2 | 2025-07-25 | 2025-07-25 |
 | 196 | [Delete Duplicate Emails](Database/0196-delete-duplicate-emails/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-18 | 2026-10-18 |
