@@ -4,14 +4,14 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 261 | 255 | 6 | 164 | 88 | 3 | 2026-12-27 |
+| 262 | 255 | 7 | 164 | 88 | 3 | 2026-12-27 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 123 | 118 | 5 | 68 | 52 | 3 |
-| [Database](Database/README.md) | 55 | 55 | 0 | 39 | 16 | 0 |
+| [Database](Database/README.md) | 56 | 55 | 1 | 39 | 17 | 0 |
 | [Math](Math/README.md) | 31 | 31 | 0 | 26 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
 | [Linked List](Linked-List/README.md) | 11 | 11 | 0 | 6 | 5 | 0 |
@@ -26,6 +26,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problem | Topic | Difficulty | Submissions | Last tried |
 | --- | --- | --- | --- | --- |
+| [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Database | Medium | 1 | 2026-12-27 |
 | [213. House Robber II](Array/0213-house-robber-ii/README.md) | Array | Medium | 1 | 2026-02-12 |
 | [1781. Sum of Beauty of All Substrings](Hash-Table/1781-sum-of-beauty-of-all-substrings/README.md) | Hash Table | Medium | 1 | 2026-02-03 |
 | [3670. Maximum Product of Two Integers With No Common Bits](Array/3670-maximum-product-of-two-integers-with-no-common-bits/README.md) | Array | Medium | 8 | 2026-01-01 |
@@ -37,6 +38,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Runtime Error | mysql |
 | 2026-12-27 | [602. Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Accepted | mysql |
 | 2026-12-26 | [1321. Restaurant Growth](Database/1321-restaurant-growth/README.md) | Accepted | mysql |
 | 2026-12-26 | [1907. Count Salary Categories](Database/1907-count-salary-categories/README.md) | Accepted | mysql |
@@ -51,13 +53,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Accepted | mysql |
 | 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Wrong Answer | mysql |
 | 2026-12-23 | [1045. Customers Who Bought All Products](Database/1045-customers-who-bought-all-products/README.md) | Accepted | mysql |
-| 2026-12-23 | [1070. Product Sales Analysis III](Database/1070-product-sales-analysis-iii/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 20 | 30 |
+| 2026-12 | 20 | 31 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -198,6 +199,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 570 | [Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/README.md) | [Database](Database/README.md) | Medium | Solved | 2 | 2026-12-16 | 2026-12-16 |
 | 577 | [Employee Bonus](Database/0577-employee-bonus/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-05 | 2026-10-05 |
 | 584 | [Find Customer Referee](Database/0584-find-customer-referee/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-09-07 | 2026-09-07 |
+| 585 | [Investments in 2016](Database/0585-investments-in-2016/README.md) | [Database](Database/README.md) | Medium | Attempted | 1 | 2026-12-27 | - |
 | 595 | [Big Countries](Database/0595-big-countries/README.md) | [Database](Database/README.md) | Easy | Solved | 4 | 2026-10-03 | 2026-10-03 |
 | 596 | [Classes With at Least 5 Students](Database/0596-classes-with-at-least-5-students/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2026-10-10 | 2026-10-10 |
 | 602 | [Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | [Database](Database/README.md) | Medium | Solved | 1 | 2026-12-27 | 2026-12-27 |
