@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 2 | 2026-02-12 | 2026-12-28 |
+| Medium | Solved | 3 | 2026-02-12 | 2026-12-28 |
 
 **Topics:** Array, Dynamic Programming
 
@@ -18,6 +18,7 @@
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | Accepted | cpp | 0 ms | 10.1 MB |
 | 2026-12-28 | Accepted | cpp | 0 ms | 10.1 MB |
 | 2026-02-12 | Compile Error | cpp | - | - |
 

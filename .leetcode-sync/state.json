@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2226659010,
+  "synced_through": 2226665194,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -3506,14 +3506,15 @@
       "topic": "Array",
       "dir": "Array/0213-house-robber-ii",
       "first_attempt_at": 1770869570,
-      "last_attempt_at": 1798464378,
+      "last_attempt_at": 1798464915,
       "solved_at": 1798464378,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":2226659010,"status":"Accepted","lang":"cpp","timestamp":1798464378,"runtime":"0 ms","memory":"10.1 MB"}
+        "cpp": {"file":"solution.cpp","id":2226665194,"status":"Accepted","lang":"cpp","timestamp":1798464915,"runtime":"0 ms","memory":"10.1 MB"}
       },
       "submissions": [
         {"id":1916495667,"status":"Compile Error","lang":"cpp","timestamp":1770869570,"runtime":null,"memory":null},
-        {"id":2226659010,"status":"Accepted","lang":"cpp","timestamp":1798464378,"runtime":"0 ms","memory":"10.1 MB"}
+        {"id":2226659010,"status":"Accepted","lang":"cpp","timestamp":1798464378,"runtime":"0 ms","memory":"10.1 MB"},
+        {"id":2226665194,"status":"Accepted","lang":"cpp","timestamp":1798464915,"runtime":"0 ms","memory":"10.1 MB"}
       ]
     },
     "weighted-word-mapping": {

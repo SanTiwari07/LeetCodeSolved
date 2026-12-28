@@ -37,6 +37,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
 | 2026-12-28 | [213. House Robber II](Array/0213-house-robber-ii/README.md) | Accepted | cpp |
+| 2026-12-28 | [213. House Robber II](Array/0213-house-robber-ii/README.md) | Accepted | cpp |
 | 2026-12-27 | [185. Department Top Three Salaries](Database/0185-department-top-three-salaries/README.md) | Accepted | mysql |
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Accepted | mysql |
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Runtime Error | mysql |
@@ -50,13 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-25 | [1929. Concatenation of Array](Array/1929-concatenation-of-array/README.md) | Accepted | cpp |
 | 2026-12-25 | [1204. Last Person to Fit in the Bus](Database/1204-last-person-to-fit-in-the-bus/README.md) | Accepted | mysql |
 | 2026-12-24 | [1164. Product Price at a Given Date](Database/1164-product-price-at-a-given-date/README.md) | Accepted | mysql |
-| 2026-12-23 | [180. Consecutive Numbers](Database/0180-consecutive-numbers/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 23 | 34 |
+| 2026-12 | 23 | 35 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -157,7 +157,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 196 | [Delete Duplicate Emails](Database/0196-delete-duplicate-emails/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-10-18 | 2026-10-18 |
 | 197 | [Rising Temperature](Database/0197-rising-temperature/README.md) | [Database](Database/README.md) | Easy | Solved | 3 | 2026-10-03 | 2026-10-03 |
 | 206 | [Reverse Linked List](Linked-List/0206-reverse-linked-list/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 4 | 2025-09-14 | 2025-09-14 |
-| 213 | [House Robber II](Array/0213-house-robber-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-02-12 | 2026-12-28 |
+| 213 | [House Robber II](Array/0213-house-robber-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-02-12 | 2026-12-28 |
 | 215 | [Kth Largest Element in an Array](Array/0215-kth-largest-element-in-an-array/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2025-10-30 | 2025-10-30 |
 | 216 | [Combination Sum III](Array/0216-combination-sum-iii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-12-10 | 2025-12-10 |
 | 217 | [Contains Duplicate](Array/0217-contains-duplicate/README.md) | [Array](Array/README.md) | Easy | Solved | 9 | 2025-08-04 | 2025-08-04 |
