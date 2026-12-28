@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 123 | 118 | 5 | 68 | 52 | 3 |
+| 123 | 119 | 4 | 68 | 52 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 1 | cpp | 2025-09-01 |
 | 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 1 | cpp | 2025-07-29 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 3 | cpp | 2025-07-27 |
-| 213 | [House Robber II](../Array/0213-house-robber-ii/README.md) | Medium | Attempted | 1 | cpp | - |
+| 213 | [House Robber II](../Array/0213-house-robber-ii/README.md) | Medium | Solved | 2 | cpp | 2026-12-28 |
 | 215 | [Kth Largest Element in an Array](../Array/0215-kth-largest-element-in-an-array/README.md) | Medium | Solved | 4 | cpp | 2025-10-30 |
 | 216 | [Combination Sum III](../Array/0216-combination-sum-iii/README.md) | Medium | Solved | 1 | cpp | 2025-12-10 |
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 9 | cpp | 2025-08-04 |
