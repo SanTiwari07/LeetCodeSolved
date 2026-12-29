@@ -52,3 +52,4 @@ Filed under their main topic, but they use this one too.
 | 3227 | [Vowels Game in a String](../Math/3227-vowels-game-in-a-string/README.md) | Math | Medium | Solved |
 | 3541 | [Find Most Frequent Vowel and Consonant](../Hash-Table/3541-find-most-frequent-vowel-and-consonant/README.md) | Hash Table | Easy | Solved |
 | 3838 | [Weighted Word Mapping](../Array/3838-weighted-word-mapping/README.md) | Array | Easy | Solved |
+| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Math | Easy | Solved |

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 31 | 31 | 0 | 26 | 5 | 0 |
+| 32 | 32 | 0 | 27 | 5 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | 3304 | [Find the K-th Character in String Game I](../Math/3304-find-the-k-th-character-in-string-game-i/README.md) | Easy | Solved | 7 | cpp | 2025-08-24 |
 | 3536 | [Maximum Product of Two Digits](../Math/3536-maximum-product-of-two-digits/README.md) | Easy | Solved | 3 | cpp | 2026-07-25 |
 | 3658 | [GCD of Odd and Even Sums](../Math/3658-gcd-of-odd-and-even-sums/README.md) | Easy | Solved | 3 | cpp | 2025-08-24 |
+| 3894 | [Traffic Signal Color](../Math/3894-traffic-signal-color/README.md) | Easy | Solved | 1 | cpp | 2026-12-29 |
 
 ## Also tagged Math
 
