@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 264 | 259 | 5 | 165 | 90 | 4 | 2026-12-29 |
+| 265 | 260 | 5 | 166 | 90 | 4 | 2026-12-29 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 123 | 119 | 4 | 68 | 52 | 3 |
+| [Array](Array/README.md) | 124 | 120 | 4 | 69 | 52 | 3 |
 | [Database](Database/README.md) | 57 | 57 | 0 | 39 | 17 | 1 |
 | [Math](Math/README.md) | 32 | 32 | 0 | 27 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
@@ -36,6 +36,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-29 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
 | 2026-12-29 | [3894. Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | Accepted | cpp |
 | 2026-12-28 | [213. House Robber II](Array/0213-house-robber-ii/README.md) | Accepted | cpp |
 | 2026-12-28 | [213. House Robber II](Array/0213-house-robber-ii/README.md) | Accepted | cpp |
@@ -50,13 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-25 | [1480. Running Sum of 1d Array](Array/1480-running-sum-of-1d-array/README.md) | Accepted | cpp |
 | 2026-12-25 | [1920. Build Array from Permutation](Array/1920-build-array-from-permutation/README.md) | Accepted | cpp |
 | 2026-12-25 | [1929. Concatenation of Array](Array/1929-concatenation-of-array/README.md) | Accepted | cpp |
-| 2026-12-25 | [1204. Last Person to Fit in the Bus](Database/1204-last-person-to-fit-in-the-bus/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 24 | 36 |
+| 2026-12 | 25 | 37 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -336,6 +336,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 3731 | [Find Missing Elements](Array/3731-find-missing-elements/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-08-04 | 2026-08-04 |
 | 3810 | [Minimum Operations to Reach Target Array](Array/3810-minimum-operations-to-reach-target-array/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-01-20 | 2026-01-20 |
 | 3838 | [Weighted Word Mapping](Array/3838-weighted-word-mapping/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-02-14 | 2026-02-14 |
+| 3842 | [Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 3863 | [Minimum Operations to Sort a String](String/3863-minimum-operations-to-sort-a-string/README.md) | [String](String/README.md) | Medium | Solved | 1 | 2026-10-21 | 2026-10-21 |
 | 3894 | [Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-12-29 | 2026-12-29 |
 | 3942 | [Minimum Operations to Sort a Permutation](Array/3942-minimum-operations-to-sort-a-permutation/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-22 | 2026-10-22 |

@@ -48,3 +48,4 @@ Filed under their main topic, but they use this one too.
 | 3668 | [Restore Finishing Order](../Array/3668-restore-finishing-order/README.md) | Array | Easy | Solved |
 | 3731 | [Find Missing Elements](../Array/3731-find-missing-elements/README.md) | Array | Easy | Solved |
 | 3810 | [Minimum Operations to Reach Target Array](../Array/3810-minimum-operations-to-reach-target-array/README.md) | Array | Medium | Solved |
+| 3842 | [Toggle Light Bulbs](../Array/3842-toggle-light-bulbs/README.md) | Array | Easy | Solved |

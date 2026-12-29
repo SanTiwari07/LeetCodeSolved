@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2227406206,
+  "synced_through": 2227427972,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -5088,6 +5088,24 @@
       },
       "submissions": [
         {"id":2227406206,"status":"Accepted","lang":"cpp","timestamp":1798548833,"runtime":"0 ms","memory":"7.9 MB"}
+      ]
+    },
+    "toggle-light-bulbs": {
+      "id": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3842-toggle-light-bulbs",
+      "first_attempt_at": 1798550888,
+      "last_attempt_at": 1798550888,
+      "solved_at": 1798550888,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227427972,"status":"Accepted","lang":"cpp","timestamp":1798550888,"runtime":"3 ms","memory":"33.6 MB"}
+      },
+      "submissions": [
+        {"id":2227427972,"status":"Accepted","lang":"cpp","timestamp":1798550888,"runtime":"3 ms","memory":"33.6 MB"}
       ]
     }
   }
