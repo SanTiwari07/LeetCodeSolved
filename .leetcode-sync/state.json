@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228231243,
+  "synced_through": 2228907011,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -591,15 +591,16 @@
       "topic": "Array",
       "dir": "Array/0027-remove-element",
       "first_attempt_at": 1754760919,
-      "last_attempt_at": 1757518603,
+      "last_attempt_at": 1798724532,
       "solved_at": 1754760919,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1766188327,"status":"Accepted","lang":"cpp","timestamp":1757518603,"runtime":"0 ms","memory":"11.9 MB"}
+        "cpp": {"file":"solution.cpp","id":2228907011,"status":"Accepted","lang":"cpp","timestamp":1798724532,"runtime":"0 ms","memory":"11.5 MB"}
       },
       "submissions": [
         {"id":1729231912,"status":"Accepted","lang":"cpp","timestamp":1754760919,"runtime":null,"memory":null},
         {"id":1729234698,"status":"Accepted","lang":"cpp","timestamp":1754761070,"runtime":null,"memory":null},
-        {"id":1766188327,"status":"Accepted","lang":"cpp","timestamp":1757518603,"runtime":"0 ms","memory":"11.9 MB"}
+        {"id":1766188327,"status":"Accepted","lang":"cpp","timestamp":1757518603,"runtime":"0 ms","memory":"11.9 MB"},
+        {"id":2228907011,"status":"Accepted","lang":"cpp","timestamp":1798724532,"runtime":"0 ms","memory":"11.5 MB"}
       ]
     },
     "plus-one": {

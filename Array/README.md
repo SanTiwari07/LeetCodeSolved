@@ -14,7 +14,7 @@
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Easy | Solved | 1 | cpp | 2026-01-19 |
 | 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 5 | cpp | 2025-10-20 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 3 | cpp | 2025-07-27 |
-| 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 3 | cpp | 2025-08-09 |
+| 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 4 | cpp | 2025-08-09 |
 | 33 | [Search in Rotated Sorted Array](../Array/0033-search-in-rotated-sorted-array/README.md) | Medium | Solved | 6 | cpp | 2025-08-16 |
 | 34 | [Find First and Last Position of Element in Sorted Array](../Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Solved | 4 | cpp | 2025-08-16 |
 | 35 | [Search Insert Position](../Array/0035-search-insert-position/README.md) | Easy | Solved | 3 | cpp | 2025-08-06 |

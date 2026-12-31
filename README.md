@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 265 | 260 | 5 | 166 | 90 | 4 | 2026-12-30 |
+| 265 | 260 | 5 | 166 | 90 | 4 | 2026-12-31 |
 
 ## Topics
 
@@ -36,6 +36,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-31 | [27. Remove Element](Array/0027-remove-element/README.md) | Accepted | cpp |
 | 2026-12-30 | [88. Merge Sorted Array](Array/0088-merge-sorted-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
 | 2026-12-29 | [3894. Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | Accepted | cpp |
@@ -50,13 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-26 | [1341. Movie Rating](Database/1341-movie-rating/README.md) | Accepted | mysql |
 | 2026-12-26 | [626. Exchange Seats](Database/0626-exchange-seats/README.md) | Accepted | mysql |
 | 2026-12-25 | [1480. Running Sum of 1d Array](Array/1480-running-sum-of-1d-array/README.md) | Accepted | cpp |
-| 2026-12-25 | [1920. Build Array from Permutation](Array/1920-build-array-from-permutation/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 25 | 38 |
+| 2026-12 | 25 | 39 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -92,7 +92,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 21 | [Merge Two Sorted Lists](Linked-List/0021-merge-two-sorted-lists/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 3 | 2025-09-20 | 2025-09-20 |
 | 24 | [Swap Nodes in Pairs](Linked-List/0024-swap-nodes-in-pairs/README.md) | [Linked List](Linked-List/README.md) | Medium | Solved | 1 | 2025-09-29 | 2025-09-29 |
 | 26 | [Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2025-07-27 | 2025-07-27 |
-| 27 | [Remove Element](Array/0027-remove-element/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2025-08-09 | 2025-08-09 |
+| 27 | [Remove Element](Array/0027-remove-element/README.md) | [Array](Array/README.md) | Easy | Solved | 4 | 2025-08-09 | 2025-08-09 |
 | 28 | [Find the Index of the First Occurrence in a String](Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2025-08-25 | 2025-08-25 |
 | 33 | [Search in Rotated Sorted Array](Array/0033-search-in-rotated-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 6 | 2025-08-16 | 2025-08-16 |
 | 34 | [Find First and Last Position of Element in Sorted Array](Array/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2025-08-16 | 2025-08-16 |
