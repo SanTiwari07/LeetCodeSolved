@@ -32,7 +32,7 @@
 | 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Medium | Solved | 1 | cpp | 2025-07-28 |
 | 78 | [Subsets](../Array/0078-subsets/README.md) | Medium | Solved | 4 | cpp | 2025-11-05 |
 | 81 | [Search in Rotated Sorted Array II](../Array/0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Solved | 3 | cpp | 2025-08-18 |
-| 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 1 | cpp | 2025-08-05 |
+| 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2025-08-05 |
 | 90 | [Subsets II](../Array/0090-subsets-ii/README.md) | Medium | Solved | 2 | cpp | 2025-12-09 |
 | 118 | [Pascal's Triangle](../Array/0118-pascals-triangle/README.md) | Easy | Solved | 1 | cpp | 2025-08-05 |
 | 120 | [Triangle](../Array/0120-triangle/README.md) | Medium | Solved | 4 | cpp | 2025-09-25 |

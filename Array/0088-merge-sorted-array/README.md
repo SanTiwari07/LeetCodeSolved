@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2025-08-05 | 2025-08-05 |
+| Easy | Solved | 2 | 2025-08-05 | 2025-08-05 |
 
 **Topics:** Array, Two Pointers, Sorting
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 12.5 MB | 2025-08-05 |
+| [cpp](solution.cpp) | Accepted | 0 ms | 12.4 MB | 2026-12-30 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | Accepted | cpp | 0 ms | 12.4 MB |
 | 2025-08-05 | Accepted | cpp | 0 ms | 12.5 MB |
 
 ## Problem

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2227427972,
+  "synced_through": 2228231243,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -498,13 +498,14 @@
       "topic": "Array",
       "dir": "Array/0088-merge-sorted-array",
       "first_attempt_at": 1754409636,
-      "last_attempt_at": 1754409636,
+      "last_attempt_at": 1798641644,
       "solved_at": 1754409636,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1724588924,"status":"Accepted","lang":"cpp","timestamp":1754409636,"runtime":"0 ms","memory":"12.5 MB"}
+        "cpp": {"file":"solution.cpp","id":2228231243,"status":"Accepted","lang":"cpp","timestamp":1798641644,"runtime":"0 ms","memory":"12.4 MB"}
       },
       "submissions": [
-        {"id":1724588924,"status":"Accepted","lang":"cpp","timestamp":1754409636,"runtime":"0 ms","memory":"12.5 MB"}
+        {"id":1724588924,"status":"Accepted","lang":"cpp","timestamp":1754409636,"runtime":"0 ms","memory":"12.5 MB"},
+        {"id":2228231243,"status":"Accepted","lang":"cpp","timestamp":1798641644,"runtime":"0 ms","memory":"12.4 MB"}
       ]
     },
     "pascals-triangle": {

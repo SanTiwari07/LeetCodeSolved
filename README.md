@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 265 | 260 | 5 | 166 | 90 | 4 | 2026-12-29 |
+| 265 | 260 | 5 | 166 | 90 | 4 | 2026-12-30 |
 
 ## Topics
 
@@ -36,6 +36,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-30 | [88. Merge Sorted Array](Array/0088-merge-sorted-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
 | 2026-12-29 | [3894. Traffic Signal Color](Math/3894-traffic-signal-color/README.md) | Accepted | cpp |
 | 2026-12-28 | [213. House Robber II](Array/0213-house-robber-ii/README.md) | Accepted | cpp |
@@ -50,13 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-26 | [626. Exchange Seats](Database/0626-exchange-seats/README.md) | Accepted | mysql |
 | 2026-12-25 | [1480. Running Sum of 1d Array](Array/1480-running-sum-of-1d-array/README.md) | Accepted | cpp |
 | 2026-12-25 | [1920. Build Array from Permutation](Array/1920-build-array-from-permutation/README.md) | Accepted | cpp |
-| 2026-12-25 | [1929. Concatenation of Array](Array/1929-concatenation-of-array/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 25 | 37 |
+| 2026-12 | 25 | 38 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
 | 2026-09 | 2 | 4 |
@@ -118,7 +118,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 78 | [Subsets](Array/0078-subsets/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2025-11-05 | 2025-11-05 |
 | 81 | [Search in Rotated Sorted Array II](Array/0081-search-in-rotated-sorted-array-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-08-18 | 2025-08-18 |
 | 83 | [Remove Duplicates from Sorted List](Linked-List/0083-remove-duplicates-from-sorted-list/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 2 | 2025-09-22 | 2025-09-22 |
-| 88 | [Merge Sorted Array](Array/0088-merge-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-08-05 | 2025-08-05 |
+| 88 | [Merge Sorted Array](Array/0088-merge-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-08-05 | 2025-08-05 |
 | 90 | [Subsets II](Array/0090-subsets-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2025-12-09 | 2025-12-09 |
 | 94 | [Binary Tree Inorder Traversal](Stack/0094-binary-tree-inorder-traversal/README.md) | [Stack](Stack/README.md) | Easy | Solved | 1 | 2025-09-26 | 2025-09-26 |
 | 98 | [Validate Binary Search Tree](Tree/0098-validate-binary-search-tree/README.md) | [Tree](Tree/README.md) | Medium | Solved | 3 | 2025-09-26 | 2025-09-26 |
