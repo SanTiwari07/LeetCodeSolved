@@ -42,7 +42,7 @@
 | 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Medium | Solved | 1 | cpp | 2026-10-18 |
 | 153 | [Find Minimum in Rotated Sorted Array](../Array/0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Solved | 3 | cpp | 2025-08-18 |
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 1 | cpp | 2025-09-01 |
-| 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 1 | cpp | 2025-07-29 |
+| 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 2 | cpp | 2025-07-29 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 3 | cpp | 2025-07-27 |
 | 213 | [House Robber II](../Array/0213-house-robber-ii/README.md) | Medium | Solved | 3 | cpp | 2026-12-28 |
 | 215 | [Kth Largest Element in an Array](../Array/0215-kth-largest-element-in-an-array/README.md) | Medium | Solved | 4 | cpp | 2025-10-30 |

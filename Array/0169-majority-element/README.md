@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2025-07-29 | 2025-07-29 |
+| Easy | Solved | 2 | 2025-07-29 | 2025-07-29 |
 
 **Topics:** Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 2260 ms | 28.2 MB | 2025-07-29 |
+| [cpp](solution.cpp) | Accepted | 6 ms | 42.2 MB | 2027-01-01 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2027-01-01 | Accepted | cpp | 6 ms | 42.2 MB |
 | 2025-07-29 | Accepted | cpp | 2260 ms | 28.2 MB |
 
 ## Problem

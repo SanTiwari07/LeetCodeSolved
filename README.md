@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 265 | 260 | 5 | 166 | 90 | 4 | 2026-12-31 |
+| 265 | 260 | 5 | 166 | 90 | 4 | 2027-01-01 |
 
 ## Topics
 
@@ -36,6 +36,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
 | 2026-12-31 | [27. Remove Element](Array/0027-remove-element/README.md) | Accepted | cpp |
 | 2026-12-30 | [88. Merge Sorted Array](Array/0088-merge-sorted-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [3842. Toggle Light Bulbs](Array/3842-toggle-light-bulbs/README.md) | Accepted | cpp |
@@ -50,12 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-26 | [1907. Count Salary Categories](Database/1907-count-salary-categories/README.md) | Accepted | mysql |
 | 2026-12-26 | [1341. Movie Rating](Database/1341-movie-rating/README.md) | Accepted | mysql |
 | 2026-12-26 | [626. Exchange Seats](Database/0626-exchange-seats/README.md) | Accepted | mysql |
-| 2026-12-25 | [1480. Running Sum of 1d Array](Array/1480-running-sum-of-1d-array/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
+| 2027-01 | 0 | 1 |
 | 2026-12 | 25 | 39 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
@@ -142,7 +143,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 1 | 2026-10-18 | 2026-10-18 |
 | 160 | [Intersection of Two Linked Lists](Hash-Table/0160-intersection-of-two-linked-lists/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 4 | 2025-11-01 | 2025-11-01 |
 | 167 | [Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-09-01 | 2025-09-01 |
-| 169 | [Majority Element](Array/0169-majority-element/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-07-29 | 2025-07-29 |
+| 169 | [Majority Element](Array/0169-majority-element/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-07-29 | 2025-07-29 |
 | 171 | [Excel Sheet Column Number](Math/0171-excel-sheet-column-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-10-03 | 2025-10-03 |
 | 172 | [Factorial Trailing Zeroes](Math/0172-factorial-trailing-zeroes/README.md) | [Math](Math/README.md) | Medium | Solved | 5 | 2025-08-01 | 2025-08-01 |
 | 175 | [Combine Two Tables](Database/0175-combine-two-tables/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2026-11-07 | 2026-11-07 |

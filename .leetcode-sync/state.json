@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228907011,
+  "synced_through": 2229447771,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -325,13 +325,14 @@
       "topic": "Array",
       "dir": "Array/0169-majority-element",
       "first_attempt_at": 1753795299,
-      "last_attempt_at": 1753795299,
+      "last_attempt_at": 1798806466,
       "solved_at": 1753795299,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1715823677,"status":"Accepted","lang":"cpp","timestamp":1753795299,"runtime":"2260 ms","memory":"28.2 MB"}
+        "cpp": {"file":"solution.cpp","id":2229447771,"status":"Accepted","lang":"cpp","timestamp":1798806466,"runtime":"6 ms","memory":"42.2 MB"}
       },
       "submissions": [
-        {"id":1715823677,"status":"Accepted","lang":"cpp","timestamp":1753795299,"runtime":"2260 ms","memory":"28.2 MB"}
+        {"id":1715823677,"status":"Accepted","lang":"cpp","timestamp":1753795299,"runtime":"2260 ms","memory":"28.2 MB"},
+        {"id":2229447771,"status":"Accepted","lang":"cpp","timestamp":1798806466,"runtime":"6 ms","memory":"42.2 MB"}
       ]
     },
     "maximum-subarray": {
