@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 265 | 260 | 5 | 166 | 90 | 4 | 2027-01-01 |
+| 266 | 261 | 5 | 166 | 91 | 4 | 2027-01-01 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 124 | 120 | 4 | 69 | 52 | 3 |
+| [Array](Array/README.md) | 125 | 121 | 4 | 69 | 53 | 3 |
 | [Database](Database/README.md) | 57 | 57 | 0 | 39 | 17 | 1 |
 | [Math](Math/README.md) | 32 | 32 | 0 | 27 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
@@ -36,6 +36,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [229. Majority Element II](Array/0229-majority-element-ii/README.md) | Accepted | cpp |
+| 2027-01-01 | [53. Maximum Subarray](Array/0053-maximum-subarray/README.md) | Accepted | cpp |
 | 2027-01-01 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
 | 2026-12-31 | [27. Remove Element](Array/0027-remove-element/README.md) | Accepted | cpp |
 | 2026-12-30 | [88. Merge Sorted Array](Array/0088-merge-sorted-array/README.md) | Accepted | cpp |
@@ -49,14 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-27 | [602. Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Accepted | mysql |
 | 2026-12-26 | [1321. Restaurant Growth](Database/1321-restaurant-growth/README.md) | Accepted | mysql |
 | 2026-12-26 | [1907. Count Salary Categories](Database/1907-count-salary-categories/README.md) | Accepted | mysql |
-| 2026-12-26 | [1341. Movie Rating](Database/1341-movie-rating/README.md) | Accepted | mysql |
-| 2026-12-26 | [626. Exchange Seats](Database/0626-exchange-seats/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 0 | 1 |
+| 2027-01 | 1 | 3 |
 | 2026-12 | 25 | 39 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
@@ -104,7 +104,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 42 | [Trapping Rain Water](Array/0042-trapping-rain-water/README.md) | [Array](Array/README.md) | Hard | Solved | 1 | 2026-01-05 | 2026-01-05 |
 | 49 | [Group Anagrams](Array/0049-group-anagrams/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-01 | 2026-01-01 |
 | 50 | [Pow(x, n)](Math/0050-powx-n/README.md) | [Math](Math/README.md) | Medium | Solved | 5 | 2025-10-02 | 2025-10-16 |
-| 53 | [Maximum Subarray](Array/0053-maximum-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2025-07-30 | 2025-07-30 |
+| 53 | [Maximum Subarray](Array/0053-maximum-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 5 | 2025-07-30 | 2025-07-30 |
 | 54 | [Spiral Matrix](Array/0054-spiral-matrix/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-01-16 | 2026-01-16 |
 | 58 | [Length of Last Word](String/0058-length-of-last-word/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2025-08-07 | 2025-08-07 |
 | 59 | [Spiral Matrix II](Array/0059-spiral-matrix-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-01-17 | 2026-01-17 |
@@ -162,6 +162,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 215 | [Kth Largest Element in an Array](Array/0215-kth-largest-element-in-an-array/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2025-10-30 | 2025-10-30 |
 | 216 | [Combination Sum III](Array/0216-combination-sum-iii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-12-10 | 2025-12-10 |
 | 217 | [Contains Duplicate](Array/0217-contains-duplicate/README.md) | [Array](Array/README.md) | Easy | Solved | 9 | 2025-08-04 | 2025-08-04 |
+| 229 | [Majority Element II](Array/0229-majority-element-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2027-01-01 | 2027-01-01 |
 | 231 | [Power of Two](Math/0231-power-of-two/README.md) | [Math](Math/README.md) | Easy | Solved | 6 | 2025-07-25 | 2025-07-25 |
 | 234 | [Palindrome Linked List](Linked-List/0234-palindrome-linked-list/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 2 | 2025-09-27 | 2025-09-27 |
 | 238 | [Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2026-01-01 | 2026-01-01 |

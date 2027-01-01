@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 124 | 120 | 4 | 69 | 52 | 3 |
+| 125 | 121 | 4 | 69 | 53 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@
 | 40 | [Combination Sum II](../Array/0040-combination-sum-ii/README.md) | Medium | Solved | 3 | cpp | 2025-12-09 |
 | 42 | [Trapping Rain Water](../Array/0042-trapping-rain-water/README.md) | Hard | Solved | 1 | cpp | 2026-01-05 |
 | 49 | [Group Anagrams](../Array/0049-group-anagrams/README.md) | Medium | Solved | 3 | cpp | 2026-01-01 |
-| 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Medium | Solved | 4 | cpp | 2025-07-30 |
+| 53 | [Maximum Subarray](../Array/0053-maximum-subarray/README.md) | Medium | Solved | 5 | cpp | 2025-07-30 |
 | 54 | [Spiral Matrix](../Array/0054-spiral-matrix/README.md) | Medium | Solved | 1 | cpp | 2026-01-16 |
 | 59 | [Spiral Matrix II](../Array/0059-spiral-matrix-ii/README.md) | Medium | Solved | 1 | cpp | 2026-01-17 |
 | 64 | [Minimum Path Sum](../Array/0064-minimum-path-sum/README.md) | Medium | Solved | 1 | cpp | 2025-11-05 |
@@ -48,6 +48,7 @@
 | 215 | [Kth Largest Element in an Array](../Array/0215-kth-largest-element-in-an-array/README.md) | Medium | Solved | 4 | cpp | 2025-10-30 |
 | 216 | [Combination Sum III](../Array/0216-combination-sum-iii/README.md) | Medium | Solved | 1 | cpp | 2025-12-10 |
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 9 | cpp | 2025-08-04 |
+| 229 | [Majority Element II](../Array/0229-majority-element-ii/README.md) | Medium | Solved | 1 | cpp | 2027-01-01 |
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 4 | cpp | 2026-01-01 |
 | 239 | [Sliding Window Maximum](../Array/0239-sliding-window-maximum/README.md) | Hard | Solved | 3 | cpp | 2026-10-20 |
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Medium | Solved | 2 | cpp | 2025-08-18 |

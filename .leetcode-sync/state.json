@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2229447771,
+  "synced_through": 2229507332,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -344,16 +344,17 @@
       "topic": "Array",
       "dir": "Array/0053-maximum-subarray",
       "first_attempt_at": 1753877475,
-      "last_attempt_at": 1753877912,
+      "last_attempt_at": 1798810430,
       "solved_at": 1753877810,
       "languages": {
-        "cpp": {"file":"solution.cpp","id":1717054167,"status":"Accepted","lang":"cpp","timestamp":1753877912,"runtime":"0 ms","memory":"71.8 MB"}
+        "cpp": {"file":"solution.cpp","id":2229489952,"status":"Accepted","lang":"cpp","timestamp":1798810430,"runtime":"0 ms","memory":"71.7 MB"}
       },
       "submissions": [
         {"id":1717047394,"status":"Wrong Answer","lang":"cpp","timestamp":1753877475,"runtime":null,"memory":null},
         {"id":1717048175,"status":"Wrong Answer","lang":"cpp","timestamp":1753877524,"runtime":null,"memory":null},
         {"id":1717052627,"status":"Accepted","lang":"cpp","timestamp":1753877810,"runtime":null,"memory":null},
-        {"id":1717054167,"status":"Accepted","lang":"cpp","timestamp":1753877912,"runtime":"0 ms","memory":"71.8 MB"}
+        {"id":1717054167,"status":"Accepted","lang":"cpp","timestamp":1753877912,"runtime":"0 ms","memory":"71.8 MB"},
+        {"id":2229489952,"status":"Accepted","lang":"cpp","timestamp":1798810430,"runtime":"0 ms","memory":"71.7 MB"}
       ]
     },
     "best-time-to-buy-and-sell-stock": {
@@ -5109,6 +5110,24 @@
       },
       "submissions": [
         {"id":2227427972,"status":"Accepted","lang":"cpp","timestamp":1798550888,"runtime":"3 ms","memory":"33.6 MB"}
+      ]
+    },
+    "majority-element-ii": {
+      "id": "229",
+      "title": "Majority Element II",
+      "slug": "majority-element-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Sorting","Counting","Boyer–Moore Majority Vote Algorithm"],
+      "topic": "Array",
+      "dir": "Array/0229-majority-element-ii",
+      "first_attempt_at": 1798811855,
+      "last_attempt_at": 1798811855,
+      "solved_at": 1798811855,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229507332,"status":"Accepted","lang":"cpp","timestamp":1798811855,"runtime":"8 ms","memory":"26.6 MB"}
+      },
+      "submissions": [
+        {"id":2229507332,"status":"Accepted","lang":"cpp","timestamp":1798811855,"runtime":"8 ms","memory":"26.6 MB"}
       ]
     }
   }
