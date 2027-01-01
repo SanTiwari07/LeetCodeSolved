@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 266 | 261 | 5 | 166 | 91 | 4 | 2027-01-01 |
+| 267 | 262 | 5 | 166 | 92 | 4 | 2027-01-01 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 125 | 121 | 4 | 69 | 53 | 3 |
+| [Array](Array/README.md) | 126 | 122 | 4 | 69 | 54 | 3 |
 | [Database](Database/README.md) | 57 | 57 | 0 | 39 | 17 | 1 |
 | [Math](Math/README.md) | 32 | 32 | 0 | 27 | 5 | 0 |
 | [Hash Table](Hash-Table/README.md) | 12 | 11 | 1 | 7 | 5 | 0 |
@@ -36,6 +36,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [152. Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | Accepted | cpp |
+| 2027-01-01 | [152. Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | Wrong Answer | cpp |
 | 2027-01-01 | [229. Majority Element II](Array/0229-majority-element-ii/README.md) | Accepted | cpp |
 | 2027-01-01 | [53. Maximum Subarray](Array/0053-maximum-subarray/README.md) | Accepted | cpp |
 | 2027-01-01 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
@@ -49,14 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Accepted | mysql |
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Runtime Error | mysql |
 | 2026-12-27 | [602. Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Accepted | mysql |
-| 2026-12-26 | [1321. Restaurant Growth](Database/1321-restaurant-growth/README.md) | Accepted | mysql |
-| 2026-12-26 | [1907. Count Salary Categories](Database/1907-count-salary-categories/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 1 | 3 |
+| 2027-01 | 2 | 5 |
 | 2026-12 | 25 | 39 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
@@ -139,6 +139,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 144 | [Binary Tree Preorder Traversal](Stack/0144-binary-tree-preorder-traversal/README.md) | [Stack](Stack/README.md) | Easy | Solved | 5 | 2025-09-26 | 2025-09-26 |
 | 150 | [Evaluate Reverse Polish Notation](Array/0150-evaluate-reverse-polish-notation/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-10-18 | 2026-10-18 |
 | 151 | [Reverse Words in a String](Two-Pointers/0151-reverse-words-in-a-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Medium | Solved | 1 | 2025-08-31 | 2025-08-31 |
+| 152 | [Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2027-01-01 | 2027-01-01 |
 | 153 | [Find Minimum in Rotated Sorted Array](Array/0153-find-minimum-in-rotated-sorted-array/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-08-18 | 2025-08-18 |
 | 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 1 | 2026-10-18 | 2026-10-18 |
 | 160 | [Intersection of Two Linked Lists](Hash-Table/0160-intersection-of-two-linked-lists/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 4 | 2025-11-01 | 2025-11-01 |

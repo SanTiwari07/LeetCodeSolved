@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2229507332,
+  "synced_through": 2229554821,
   "problems": {
     "fibonacci-number": {
       "id": "509",
@@ -5128,6 +5128,25 @@
       },
       "submissions": [
         {"id":2229507332,"status":"Accepted","lang":"cpp","timestamp":1798811855,"runtime":"8 ms","memory":"26.6 MB"}
+      ]
+    },
+    "maximum-product-subarray": {
+      "id": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0152-maximum-product-subarray",
+      "first_attempt_at": 1798815515,
+      "last_attempt_at": 1798815638,
+      "solved_at": 1798815638,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229554821,"status":"Accepted","lang":"cpp","timestamp":1798815638,"runtime":"0 ms","memory":"17.8 MB"}
+      },
+      "submissions": [
+        {"id":2229553280,"status":"Wrong Answer","lang":"cpp","timestamp":1798815515,"runtime":null,"memory":null},
+        {"id":2229554821,"status":"Accepted","lang":"cpp","timestamp":1798815638,"runtime":"0 ms","memory":"17.8 MB"}
       ]
     }
   }
