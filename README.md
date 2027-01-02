@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 267 | 262 | 5 | 166 | 92 | 4 | 2027-01-01 |
+| 267 | 262 | 5 | 166 | 92 | 4 | 2027-01-02 |
 
 ## Topics
 
@@ -36,6 +36,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-02 | [75. Sort Colors](Array/0075-sort-colors/README.md) | Accepted | cpp |
 | 2027-01-01 | [152. Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | Accepted | cpp |
 | 2027-01-01 | [152. Maximum Product Subarray](Array/0152-maximum-product-subarray/README.md) | Wrong Answer | cpp |
 | 2027-01-01 | [229. Majority Element II](Array/0229-majority-element-ii/README.md) | Accepted | cpp |
@@ -50,13 +51,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-27 | [185. Department Top Three Salaries](Database/0185-department-top-three-salaries/README.md) | Accepted | mysql |
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Accepted | mysql |
 | 2026-12-27 | [585. Investments in 2016](Database/0585-investments-in-2016/README.md) | Runtime Error | mysql |
-| 2026-12-27 | [602. Friend Requests II: Who Has the Most Friends](Database/0602-friend-requests-ii-who-has-the-most-friends/README.md) | Accepted | mysql |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 2 | 5 |
+| 2027-01 | 2 | 6 |
 | 2026-12 | 25 | 39 |
 | 2026-11 | 5 | 5 |
 | 2026-10 | 47 | 104 |
@@ -115,7 +115,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 69 | [Sqrt(x)](Math/0069-sqrtx/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2025-08-08 | 2025-08-08 |
 | 70 | [Climbing Stairs](Math/0070-climbing-stairs/README.md) | [Math](Math/README.md) | Easy | Solved | 3 | 2025-09-08 | 2025-09-08 |
 | 74 | [Search a 2D Matrix](Array/0074-search-a-2d-matrix/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-08-18 | 2025-08-18 |
-| 75 | [Sort Colors](Array/0075-sort-colors/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2025-07-28 | 2025-07-28 |
+| 75 | [Sort Colors](Array/0075-sort-colors/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2025-07-28 | 2025-07-28 |
 | 78 | [Subsets](Array/0078-subsets/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2025-11-05 | 2025-11-05 |
 | 81 | [Search in Rotated Sorted Array II](Array/0081-search-in-rotated-sorted-array-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2025-08-18 | 2025-08-18 |
 | 83 | [Remove Duplicates from Sorted List](Linked-List/0083-remove-duplicates-from-sorted-list/README.md) | [Linked List](Linked-List/README.md) | Easy | Solved | 2 | 2025-09-22 | 2025-09-22 |

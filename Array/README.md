@@ -29,7 +29,7 @@
 | 64 | [Minimum Path Sum](../Array/0064-minimum-path-sum/README.md) | Medium | Solved | 1 | cpp | 2025-11-05 |
 | 66 | [Plus One](../Array/0066-plus-one/README.md) | Easy | Solved | 1 | cpp | 2025-08-10 |
 | 74 | [Search a 2D Matrix](../Array/0074-search-a-2d-matrix/README.md) | Medium | Solved | 3 | cpp | 2025-08-18 |
-| 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Medium | Solved | 1 | cpp | 2025-07-28 |
+| 75 | [Sort Colors](../Array/0075-sort-colors/README.md) | Medium | Solved | 2 | cpp | 2025-07-28 |
 | 78 | [Subsets](../Array/0078-subsets/README.md) | Medium | Solved | 4 | cpp | 2025-11-05 |
 | 81 | [Search in Rotated Sorted Array II](../Array/0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Solved | 3 | cpp | 2025-08-18 |
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 2 | cpp | 2025-08-05 |

@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 1 | 2025-07-28 | 2025-07-28 |
+| Medium | Solved | 2 | 2025-07-28 | 2025-07-28 |
 
 **Topics:** Array, Two Pointers, Sorting, Quicksort, Bubble Sort
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [cpp](solution.cpp) | Accepted | 0 ms | 11.6 MB | 2025-07-28 |
+| [cpp](solution.cpp) | Accepted | 0 ms | 11.6 MB | 2027-01-02 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | Accepted | cpp | 0 ms | 11.6 MB |
 | 2025-07-28 | Accepted | cpp | 0 ms | 11.6 MB |
 
 ## Problem
